@@ -1,0 +1,8 @@
+{
+  "autoload": {
+    "psr-4": { "EOM\\": "includes/" }
+  },
+  "require": {
+    "google/apiclient": "^2.0"
+  }
+}
