@@ -23,10 +23,10 @@
 define( 'DB_NAME', 'SuperEmployee' );
 
 /** Database username */
-define( 'DB_USER', 'root' );
+define( 'DB_USER', 'supermployeedb' );
 
 /** Database password */
-define( 'DB_PASSWORD', '' );
+define( 'DB_PASSWORD', 'mploy226270' );
 
 /** Database hostname */
 define( 'DB_HOST', 'localhost' );
