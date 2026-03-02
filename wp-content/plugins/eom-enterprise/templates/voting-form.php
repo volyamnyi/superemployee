@@ -1,3 +1,14 @@
+
+<?php
+if (!session_id())
+    session_start();
+$is_logged_in = !empty($_SESSION['eom_google_user']);
+?>
+<?php if (!empty($_SESSION['eom_google_user'])): ?>
+    <p>Ви увійшли як: <?= esc_html($_SESSION['eom_google_user']['email']); ?></p>
+    <a href="<?= esc_url(home_url('/?eom_logout=1')); ?>">Вийти</a>
+<?php endif; ?>
+ <?php if ($is_logged_in): ?>
 <!-- ===== SEARCH ===== -->
 <div class="eom-search-wrapper">
     <input type="text" id="employee-search" placeholder="🔎 Пошук працівника..." autocomplete="off">
@@ -92,3 +103,8 @@
 
     </div>
 </div>
+<?php else: ?>
+        <p>Щоб проголосувати, увійдіть через Google:</p>
+        <button id="google-login-btn">Увійти через Google</button>
+<?php endif; ?>
+    

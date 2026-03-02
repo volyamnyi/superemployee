@@ -30,47 +30,77 @@ class Admin_Page
         add_action('admin_init', function () {
             register_setting('eom_settings_group', 'eom_google_client_id');
             register_setting('eom_settings_group', 'eom_pf_token');
+            register_setting('eom_settings_group', 'eom_google_client_secret');
         });
     }
 
     public function render_settings_page()
     {
+        ?>
+    <div class="wrap">
+        <h1>Super Employee – Налаштування</h1>
+
+        <!-- ================= Основні налаштування ================= -->
+        <form method="post" action="options.php">
+            <?php
+            settings_fields('eom_settings_group');
+            do_settings_sections('eom_settings_group');
+            ?>
+            <table class="form-table">
+                <tr valign="top">
+                    <th scope="row">Google Client ID</th>
+                    <td>
+                        <input type="text" name="eom_google_client_id"
+                               value="<?php echo esc_attr(get_option('eom_google_client_id')); ?>"
+                               style="width: 400px;">
+                    </td>
+                </tr>
+                <tr valign="top">
+                    <th scope="row">Google Client Secret</th>
+                    <td>
+                        <input type="text" name="eom_google_client_secret"
+                               value="<?php echo esc_attr(get_option('eom_google_client_secret')); ?>"
+                               style="width: 400px;">
+                    </td>
+                </tr>
+                <tr valign="top">
+                    <th scope="row">PeopleForce API Token</th>
+                    <td>
+                        <input type="text" name="eom_pf_token"
+                               value="<?php echo esc_attr(get_option('eom_pf_token')); ?>"
+                               style="width: 400px;">
+                    </td>
+                </tr>
+            </table>
+            <?php submit_button(); ?>
+        </form>
+
+       <h2>Синхронізація працівників PeopleForce</h2>
+<form method="post">
+    <?php wp_nonce_field('eom_sync_employees', 'eom_sync_nonce'); ?>
+    <input type="submit" name="eom_sync_button" class="button button-primary" value="Синхронізувати зараз">
+</form>
+
+<?php
+        if (!empty($_POST['eom_sync_button']) && check_admin_referer('eom_sync_employees', 'eom_sync_nonce')) {
+            $service = new \EOM\Services\Peopleforce_Service();
+            $employees = $service->fetch_employees_from_api();
+
+            echo '<div class="notice notice-success is-dismissible"><p>Синхронізація завершена! Завантажено ' . count($employees) . ' працівників.</p></div>';
+        }
 ?>
-        <div class="wrap">
-            <h1>Super Employee – Налаштування</h1>
-            <form method="post" action="options.php">
-                <?php
-                settings_fields('eom_settings_group');
-                do_settings_sections('eom_settings_group');
-                ?>
-                <table class="form-table">
-                    <tr valign="top">
-                        <th scope="row">Google Client ID</th>
-                        <td>
-                            <input type="text" name="eom_google_client_id" value="<?php echo esc_attr(get_option('eom_google_client_id')); ?>" style="width: 400px;">
-                        </td>
-                    </tr>
-                    <tr valign="top">
-                        <th scope="row">PeopleForce API Token</th>
-                        <td>
-                            <input type="text" name="eom_pf_token" value="<?php echo esc_attr(get_option('eom_pf_token')); ?>" style="width: 400px;">
-                        </td>
-                    </tr>
-                </table>
-                <?php submit_button(); ?>
-            </form>
-        </div>
+    </div>
     <?php
     }
 
     public function render_live_rating_page()
     {
-        if (!current_user_can('manage_options')) return;
+        if (!current_user_can('manage_options'))
+            return;
 
-        // Підключаємо Chart.js через enqueue
         wp_enqueue_script('chart-js', 'https://cdn.jsdelivr.net/npm/chart.js', [], null, true);
 
-    ?>
+        ?>
         <div class="wrap">
             <h1>Live Rating – Super Employee</h1>
             <canvas id="eomChart" width="800" height="400"></canvas>
