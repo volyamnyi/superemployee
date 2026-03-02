@@ -12,6 +12,7 @@ define('EOM_VERSION', '1.0.0');
 define('EOM_PATH', plugin_dir_path(__FILE__));
 define('EOM_URL', plugin_dir_url(__FILE__));
 
+require_once EOM_PATH . 'includes/Core/Activator.php';
 require_once EOM_PATH . 'includes/Core/Plugin.php';
 
 register_activation_hook(__FILE__, ['EOM\Core\Activator', 'activate']);
