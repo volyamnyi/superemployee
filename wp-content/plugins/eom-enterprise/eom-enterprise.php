@@ -53,5 +53,4 @@ add_action('init', function () {
         exit;
     }
 });
-=======
->>>>>>> 86a30ccb (added require Activator.php to the main plugin file)
+
