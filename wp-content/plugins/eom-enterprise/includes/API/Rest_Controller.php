@@ -16,7 +16,7 @@ class Rest_Controller extends WP_REST_Controller
         ]);
 
         register_rest_route('eom/v1', '/live-rating', [
-            'methods'  => 'GET',
+            'methods' => 'GET',
             'callback' => [$this, 'get_live_rating'],
             'permission_callback' => '__return_true'
         ]);
@@ -30,38 +30,41 @@ class Rest_Controller extends WP_REST_Controller
 
         $data = $request->get_json_params() ?? [];
 
-        $employees   = $data['employees'] ?? [];
-        $gratitude   = sanitize_textarea_field($data['gratitude_text'] ?? '');
-        $value_type  = sanitize_text_field($data['value_type'] ?? '');
+        $employees = $data['employees'] ?? [];
+        $gratitude = sanitize_textarea_field($data['gratitude_text'] ?? '');
+        $value_type = sanitize_text_field($data['value_type'] ?? '');
         $fingerprint = sanitize_text_field($data['fingerprint'] ?? '');
 
         if (empty($employees) || empty($gratitude) || empty($value_type)) {
             return new WP_REST_Response(['message' => 'Заповніть усі поля'], 400);
         }
 
-        $current_user = wp_get_current_user();
+        // $current_user = wp_get_current_user();
+        $current_user = $_SESSION['eom_google_user'] ?? [
+            'email' => 'guest@example.com',
+            'name' => 'Гість'
+        ];
 
         $voter_email = $current_user->user_email ?: 'guest';
-        $voter_name  = !empty($data['anonymous']) ? 'Анонім' : $current_user->display_name;
+        $voter_name = !empty($data['anonymous']) ? 'Анонім' : $current_user->display_name;
 
-        $month_key = date('Y-m'); // для фільтрації по місяцю
+        $month_key = date('Y-m');  // для фільтрації по місяцю
 
         foreach ($employees as $emp_email) {
-
             $inserted = $wpdb->insert(
                 $table,
                 [
-                    'voter_email'   => $voter_email,
-                    'voter_name'    => $voter_name,
+                    'voter_email' => $voter_email,
+                    'voter_name' => $voter_name,
                     'employee_email' => sanitize_email($emp_email),
-                    'month_key'     => $month_key,
-                    'ip_address'    => $_SERVER['REMOTE_ADDR'] ?? '',
-                    'user_agent'    => $_SERVER['HTTP_USER_AGENT'] ?? '',
-                    'fingerprint'   => $fingerprint,
-                    'is_anonymous'  => !empty($data['anonymous']) ? 1 : 0,
-                    'created_at'    => current_time('mysql'),
+                    'month_key' => $month_key,
+                    'ip_address' => $_SERVER['REMOTE_ADDR'] ?? '',
+                    'user_agent' => $_SERVER['HTTP_USER_AGENT'] ?? '',
+                    'fingerprint' => $fingerprint,
+                    'is_anonymous' => !empty($data['anonymous']) ? 1 : 0,
+                    'created_at' => current_time('mysql'),
                     'gratitude_text' => $gratitude,
-                    'value_type'    => $value_type
+                    'value_type' => $value_type
                 ],
                 ['%s', '%s', '%s', '%s', '%s', '%s', '%s', '%d', '%s', '%s', '%s']
             );
@@ -74,18 +77,18 @@ class Rest_Controller extends WP_REST_Controller
             }
 
             // EMAIL
-            $subject = "Вам подяка від колеги 🎉";
+            $subject = 'Вам подяка від колеги 🎉';
 
             $message = "
-Ви отримали голос!
+                Ви отримали голос!
 
-Подяка:
-$gratitude
+                Подяка:
+            $gratitude
 
-Категорія: $value_type
+            Категорія: $value_type
 
-Від: $voter_name
-";
+            Від: $voter_name
+            ";
 
             wp_mail($emp_email, $subject, $message);
         }

@@ -4,20 +4,39 @@ namespace EOM\Services;
 class Peopleforce_Service
 {
     private $base_endpoint = 'https://app.peopleforce.io/api/public/v3/employees?status=active';
+    private $cache_file;
+
+    public function __construct()
+    {
+        $this->cache_file = WP_CONTENT_DIR . '/uploads/eom_cache/employees.json';
+        if (!file_exists(dirname($this->cache_file))) {
+            mkdir(dirname($this->cache_file), 0755, true);
+        }
+    }
 
     /**
-     * Повертає список усіх активних працівників з PeopleForce
-     * @return array
+     * Отримати працівників з кешу (JSON файл) або API
      */
-    public function get_employees()
+    public function get_employees(): array
     {
-        // Кеш на 6 годин
-        /*$cached = get_transient('eom_pf_employees');
-        if ($cached) {
-            return $cached;
-        }*/
+        if (file_exists($this->cache_file)) {
+            $data = file_get_contents($this->cache_file);
+            $employees = json_decode($data, true);
+            if (is_array($employees)) {
+                return $employees; // повертаємо кеш
+            }
+        }
 
-        $api_key = get_option('eom_pf_token'); 
+        // Якщо файлу немає або він порожній, викликаємо API
+        return $this->fetch_employees_from_api();
+    }
+
+    /**
+     * Примусово отримати працівників з API та зберегти у файл
+     */
+    public function fetch_employees_from_api(): array
+    {
+        $api_key = get_option('eom_pf_token');
         if (empty($api_key)) {
             error_log('[EOM] PeopleForce API Key не вказаний');
             return [];
@@ -32,10 +51,10 @@ class Peopleforce_Service
 
             $response = wp_remote_get($url, [
                 'headers' => [
-                    "X-API-KEY" => trim($api_key),
-                    'Accept'    => '*/*'
+                    'X-API-KEY' => trim($api_key),
+                    'Accept' => '*/*'
                 ],
-                'timeout' => 15
+                'timeout' => 20
             ]);
 
             if (is_wp_error($response)) {
@@ -51,44 +70,33 @@ class Peopleforce_Service
                 break;
             }
 
-            $employees = array_filter($data['data'], function ($emp) {
-                return isset($emp['status'], $emp['access']) &&
-                       $emp['status'] === 'employed' || $emp['status'] === 'probation' &&
-                       $emp['access'] === true;
-            });
+            foreach ($data['data'] as $emp) {
+                $status = $emp['status'] ?? '';
+                $access = $emp['access'] ?? false;
+                if (in_array($status, ['employed','probation'], true) && $access) {
+                    $allEmployees[] = $emp;
+                }
+            }
 
-            $allEmployees = array_merge($allEmployees, $employees);
-
-            // Отримуємо загальну кількість сторінок
             $totalPages = $data['metadata']['pagination']['pages'] ?? 1;
             $page++;
-
         } while ($page <= $totalPages);
 
-        set_transient('eom_pf_employees', $allEmployees, 6 * HOUR_IN_SECONDS);
+        // Зберігаємо у JSON файл
+        file_put_contents($this->cache_file, wp_json_encode($allEmployees, JSON_PRETTY_PRINT));
+
+        error_log('Employees cached to file: ' . count($allEmployees));
 
         return $allEmployees;
     }
 
     /**
-     * Перевіряє, чи є email дійсним працівником
-     * @param string $email
-     * @return bool
-     */
-    public function is_valid_employee($email)
-    {
-        $employees = $this->get_employees();
-        foreach ($employees as $emp) {
-            if (isset($emp['email']) && $emp['email'] === $email) return true;
-        }
-        return false;
-    }
-
-    /**
-     * Очистка кешу (для дебагу)
+     * Очистити кеш (видалити файл)
      */
     public function clear_cache()
     {
-        delete_transient('eom_pf_employees');
+        if (file_exists($this->cache_file)) {
+            unlink($this->cache_file);
+        }
     }
 }

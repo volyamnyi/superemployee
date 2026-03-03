@@ -45,6 +45,7 @@ document.addEventListener("DOMContentLoaded", function () {
     modal.style.display = "none";
   }
 
+  if(closeBtn)
   closeBtn.addEventListener("click", closeModal);
   window.addEventListener("click", (e) => {
     if (e.target === modal) closeModal();
@@ -60,6 +61,7 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   /* ================= VOTE ================= */
+  if(confirmBtn)
   confirmBtn.addEventListener("click", async () => {
     const gratitude = document.getElementById("gratitude-text").value.trim();
     const valueType = document.querySelector(
@@ -127,7 +129,7 @@ document.addEventListener("DOMContentLoaded", function () {
         li.classList.add("search-suggestion-item");
 
         li.addEventListener("click", () => {
-          // Знаходимо **реальний індекс у Swiper** (враховує loop)
+          // Знаходимо реальний індекс у Swiper (враховує loop)
           const realIndex = swiper.slides.indexOf(slide);
           swiper.slideTo(realIndex); // плавне переміщення
           searchInput.value = "";
@@ -172,4 +174,15 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
   }
+
+  /* =============== Google Auth ==================== */
+  document.getElementById("google-login-btn")?.addEventListener("click", () => {
+    const clientId = eomData.googleClientId;
+    const redirectUri = encodeURIComponent(eomData.googleRedirectUri); 
+    const scope = encodeURIComponent("email profile openid");
+
+    const authUrl = `https://accounts.google.com/o/oauth2/v2/auth?client_id=${clientId}&redirect_uri=${redirectUri}&response_type=code&scope=${scope}&prompt=select_account`;
+
+    window.location.href = authUrl;
+  });
 });
