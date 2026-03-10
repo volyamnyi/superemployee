@@ -1,5 +1,4 @@
 <?php
-
 /**
  * Plugin Name: Super Employee
  * Description: Enterprise voting system with PeopleForce integration, 3D slider and live rating.
