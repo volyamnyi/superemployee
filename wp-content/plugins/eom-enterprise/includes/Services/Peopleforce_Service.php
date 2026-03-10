@@ -14,9 +14,7 @@ class Peopleforce_Service
         }
     }
 
-    /**
-     * Отримати працівників з кешу (JSON файл) або API
-     */
+  
     public function get_employees(): array
     {
         if (file_exists($this->cache_file)) {
@@ -27,13 +25,11 @@ class Peopleforce_Service
             }
         }
 
-        // Якщо файлу немає або він порожній, викликаємо API
+     
         return $this->fetch_employees_from_api();
     }
 
-    /**
-     * Примусово отримати працівників з API та зберегти у файл
-     */
+  
     public function fetch_employees_from_api(): array
     {
         $api_key = get_option('eom_pf_token');
@@ -82,7 +78,7 @@ class Peopleforce_Service
             $page++;
         } while ($page <= $totalPages);
 
-        // Зберігаємо у JSON файл
+       
         file_put_contents($this->cache_file, wp_json_encode($allEmployees, JSON_PRETTY_PRINT));
 
         error_log('Employees cached to file: ' . count($allEmployees));
@@ -90,9 +86,7 @@ class Peopleforce_Service
         return $allEmployees;
     }
 
-    /**
-     * Очистити кеш (видалити файл)
-     */
+  
     public function clear_cache()
     {
         if (file_exists($this->cache_file)) {

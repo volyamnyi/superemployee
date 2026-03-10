@@ -23,6 +23,8 @@ class Activator
             is_anonymous TINYINT(1),
             created_at DATETIME,
             PRIMARY KEY (id),
+            gratitude_text TEXT,
+            value_type VARCHAR(20),
             KEY voter_email (voter_email),
             KEY employee_email (employee_email),
             KEY month_key (month_key),

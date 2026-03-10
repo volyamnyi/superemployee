@@ -84,17 +84,17 @@ $is_logged_in = !empty($_SESSION['eom_google_user']);
 
         <div class="value-type-wrapper">
             <label>
-                <input type="radio" name="value_type" value="team">
+                <input type="radio" name="value_type" value="Ми команда">
                 Ми команда
             </label>
 
             <label>
-                <input type="radio" name="value_type" value="values">
+                <input type="radio" name="value_type" value="Ми живемо за цінностями">
                 Ми живемо за цінностями
             </label>
 
             <label>
-                <input type="radio" name="value_type" value="patient">
+                <input type="radio" name="value_type" value="Ми працюємо заради пацієнта">
                 Ми працюємо заради пацієнта
             </label>
         </div>

@@ -45,8 +45,7 @@ document.addEventListener("DOMContentLoaded", function () {
     modal.style.display = "none";
   }
 
-  if(closeBtn)
-  closeBtn.addEventListener("click", closeModal);
+  if (closeBtn) closeBtn.addEventListener("click", closeModal);
   window.addEventListener("click", (e) => {
     if (e.target === modal) closeModal();
   });
@@ -57,45 +56,48 @@ document.addEventListener("DOMContentLoaded", function () {
       const anonymous =
         card.querySelector(".anonymous-checkbox")?.checked || false;
       openModal(btn.dataset.email, btn.dataset.name, anonymous);
+      btn.disabled = true;
+      btn.textContent = "Вже проголосовано";
+      btn.classList.add("voted");
     });
   });
 
   /* ================= VOTE ================= */
-  if(confirmBtn)
-  confirmBtn.addEventListener("click", async () => {
-    const gratitude = document.getElementById("gratitude-text").value.trim();
-    const valueType = document.querySelector(
-      'input[name="value_type"]:checked',
-    )?.value;
-    if (!gratitude || !valueType) {
-      alert("Заповніть всі поля");
-      return;
-    }
+  if (confirmBtn)
+    confirmBtn.addEventListener("click", async () => {
+      const gratitude = document.getElementById("gratitude-text").value.trim();
+      const valueType = document.querySelector(
+        'input[name="value_type"]:checked',
+      )?.value;
+      if (!gratitude || !valueType) {
+        alert("Заповніть всі поля");
+        return;
+      }
 
-    const fingerprint = btoa(
-      navigator.userAgent + screen.width + screen.height,
-    );
+      const fingerprint = btoa(
+        navigator.userAgent + screen.width + screen.height,
+      );
 
-    try {
-      const res = await fetch(eomData.restUrl + "vote", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          employees: [selectedEmail],
-          anonymous: selectedAnonymous,
-          fingerprint,
-          gratitude_text: gratitude,
-          value_type: valueType,
-        }),
-      });
-      const data = await res.json();
-      alert(data.message || "Голосування успішне");
-      closeModal();
-    } catch (err) {
-      console.error(err);
-      alert("Помилка при голосуванні");
-    }
-  });
+      try {
+        const res = await fetch(eomData.restUrl + "vote", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            employees: [selectedEmail],
+            anonymous: selectedAnonymous,
+            fingerprint,
+            gratitude_text: gratitude,
+            value_type: valueType,
+          }),
+        });
+        const data = await res.json();
+        alert(data.message || "Голосування успішне");
+        closeModal();
+      } catch (err) {
+        console.error(err);
+        alert("Помилка при голосуванні");
+      }
+    });
 
   /* ================= SEARCH ================= */
   const searchInput = document.getElementById("employee-search");
@@ -178,11 +180,31 @@ document.addEventListener("DOMContentLoaded", function () {
   /* =============== Google Auth ==================== */
   document.getElementById("google-login-btn")?.addEventListener("click", () => {
     const clientId = eomData.googleClientId;
-    const redirectUri = encodeURIComponent(eomData.googleRedirectUri); 
+    const redirectUri = encodeURIComponent(eomData.googleRedirectUri);
     const scope = encodeURIComponent("email profile openid");
 
     const authUrl = `https://accounts.google.com/o/oauth2/v2/auth?client_id=${clientId}&redirect_uri=${redirectUri}&response_type=code&scope=${scope}&prompt=select_account`;
 
     window.location.href = authUrl;
+  });
+});
+
+document.addEventListener("DOMContentLoaded", async () => {
+  let votedEmails = [];
+
+  try {
+    const res = await fetch(eomData.restUrl + "my-votes");
+    votedEmails = await res.json(); // масив email
+  } catch (err) {
+    console.error("Не вдалося отримати голоси користувача:", err);
+  }
+
+  document.querySelectorAll(".vote-btn").forEach((btn) => {
+    const email = btn.dataset.email;
+    if (votedEmails.includes(email)) {
+      btn.disabled = true;
+      btn.textContent = "Вже проголосовано";
+      btn.classList.add("voted");
+    }
   });
 });

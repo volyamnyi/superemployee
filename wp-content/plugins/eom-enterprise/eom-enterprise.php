@@ -20,6 +20,10 @@ if (file_exists(EOM_PATH . 'vendor/autoload.php')) {
 require_once EOM_PATH . 'includes/Core/Plugin.php';
 require_once EOM_PATH . 'includes/Services/Google_Auth_Service.php';
 
+if (file_exists(EOM_PATH . 'includes/Core/Activator.php')) {
+    require_once EOM_PATH . 'includes/Core/Activator.php';
+}
+
 register_activation_hook(__FILE__, ['EOM\Core\Activator', 'activate']);
 register_deactivation_hook(__FILE__, ['EOM\Core\Activator', 'deactivate']);
 
@@ -29,18 +33,11 @@ add_action('plugins_loaded', function () {
 
 // ================== Google OAuth redirect ==================
 add_action('admin_post_nopriv_eom_google_auth', [\EOM\Services\Google_Auth_Service::class, 'handle_redirect']);
-
-/*add_action('template_redirect', function () {
-    if (is_page('voting')) {
-        if (!session_id())
-            session_start();
-
-        if (empty($_SESSION['eom_google_user'])) {
-            wp_redirect(home_url());
-            exit;
-        }
+add_action('init', function () {
+    if (!session_id()) {
+        session_start();
     }
-});*/
+}, 1);
 
 add_action('init', function () {
     if (isset($_GET['eom_logout'])) {

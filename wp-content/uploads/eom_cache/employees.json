@@ -215,8 +215,8 @@
         "first_name": "\u0410\u0434\u0440\u0456\u0430\u043d\u0430",
         "middle_name": "\u041c\u0438\u0445\u0430\u0439\u043b\u0456\u0432\u043d\u0430",
         "last_name": "\u0410\u0414\u0410\u041c\u0406\u0412",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
-        "email": "",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCR3R6Y0FNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--b8d85f46d2876471d54310b38591a83c35a385f7\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
+        "email": "a.adamiv@superhumans.com",
         "personal_email": "",
         "date_of_birth": "1971-02-19",
         "probation_ends_on": "2026-06-03",
@@ -257,7 +257,7 @@
             "email": "i.tyshyk@superhumans.com"
         },
         "created_at": "2026-02-27T13:19:23.547Z",
-        "updated_at": "2026-02-27T13:21:38.394Z"
+        "updated_at": "2026-03-03T11:22:41.348Z"
     },
     {
         "id": 280362,
@@ -569,7 +569,7 @@
             "email": "a.fenko@superhumans.com"
         },
         "created_at": "2025-03-05T11:12:40.487Z",
-        "updated_at": "2026-02-20T17:43:43.513Z"
+        "updated_at": "2026-03-03T11:39:30.758Z"
     },
     {
         "id": 489067,
@@ -778,6 +778,58 @@
         },
         "created_at": "2025-05-01T06:29:02.081Z",
         "updated_at": "2025-12-31T01:00:17.657Z"
+    },
+    {
+        "id": 660436,
+        "status": "probation",
+        "access": true,
+        "full_name": "\u0410\u041f\u041e\u041d\u041e\u0412\u0410 \u0410\u043d\u043d\u0430",
+        "first_name": "\u0410\u043d\u043d\u0430",
+        "middle_name": "\u0412\u043e\u043b\u043e\u0434\u0438\u043c\u0438\u0440\u0456\u0432\u043d\u0430 ",
+        "last_name": "\u0410\u041f\u041e\u041d\u041e\u0412\u0410",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCTzNoYndNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--2e5510cf9c69ff2e20f46e371b3e4d6862866f9f\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--808f65a1ff30a4a6d4fa26aa8bb792611f542fec\/%D0%90%D0%9F%D0%9E%D0%9D%D0%9E%D0%92%D0%90%20%D0%90%D0%BD%D0%BD%D0%B0%20%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%96%D0%B2%D0%BD%D0%B0.jpg?expires_in=86400",
+        "email": "",
+        "personal_email": "goto4ka2@gmail.com",
+        "date_of_birth": "1996-12-11",
+        "probation_ends_on": "2026-06-16",
+        "hired_on": "2026-03-16",
+        "gender": {
+            "id": 11467,
+            "name": "female"
+        },
+        "legal_entity": null,
+        "position": {
+            "id": 190686,
+            "name": "\u0415\u0440\u0433\u043e\u0442\u0435\u0440\u0430\u043f\u0435\u0432\u0442"
+        },
+        "job_level": null,
+        "location": {
+            "id": 58602,
+            "name": "\u041e\u0434\u0435\u0441\u0430"
+        },
+        "employment_type": {
+            "id": 20495,
+            "name": "Full-time"
+        },
+        "division": null,
+        "job_profile": null,
+        "department": {
+            "id": 139378,
+            "name": "\u0412\u0456\u0434\u0434\u0456\u043b\u0435\u043d\u043d\u044f \"\u0426\u0435\u043d\u0442\u0440 \u0440\u0435\u0430\u0431\u0456\u043b\u0456\u0442\u0430\u0446\u0456\u0457\" \u041e\u0434\u0435\u0441\u0430",
+            "parent_id": 137215,
+            "manager_id": 642148,
+            "department_level": null,
+            "created_at": "2026-02-17T06:25:36.120Z",
+            "updated_at": "2026-02-18T12:43:19.410Z"
+        },
+        "reporting_to": {
+            "id": 642148,
+            "first_name": "\u041e\u043b\u0435\u043d\u0430",
+            "last_name": "\u0422\u0410\u0420\u0410\u041a\u0410\u041d\u041e\u0412\u0410",
+            "email": "o.tarakanova@superhumans.com"
+        },
+        "created_at": "2026-03-02T11:23:57.110Z",
+        "updated_at": "2026-03-03T07:23:28.423Z"
     },
     {
         "id": 613982,
@@ -1712,8 +1764,8 @@
         "middle_name": "\u0410\u043d\u0434\u0440\u0456\u0457\u0432\u043d\u0430",
         "last_name": "\u0411\u0410\u0422\u042c\u041a\u041e",
         "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCT0pCYmdNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--79acb918809517d2855320b314a3bde42dafbc82\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
-        "email": "",
-        "personal_email": "batkooksanka187@gmail.com",
+        "email": "o.batko@superhumans.com",
+        "personal_email": "",
         "date_of_birth": "2000-06-12",
         "probation_ends_on": "2026-06-02",
         "hired_on": "2026-03-02",
@@ -1753,7 +1805,7 @@
             "email": "i.tyshyk@superhumans.com"
         },
         "created_at": "2026-02-26T09:59:29.710Z",
-        "updated_at": "2026-02-26T10:00:20.885Z"
+        "updated_at": "2026-03-02T07:12:39.036Z"
     },
     {
         "id": 556717,
@@ -2999,7 +3051,7 @@
         "first_name": "\u042f\u0440\u0438\u043d\u0430",
         "middle_name": "\u0412\u043e\u043b\u043e\u0434\u0438\u043c\u0438\u0440\u0456\u0432\u043d\u0430",
         "last_name": "\u0411\u041e\u0420\u0421\u0423\u041a",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "y.borsuk@superhumans.com",
         "personal_email": "y.borsuk@superhumans.com",
         "date_of_birth": "2000-03-02",
@@ -3041,7 +3093,7 @@
             "email": "n.lozynska@superhumans.com"
         },
         "created_at": "2024-08-06T12:57:08.931Z",
-        "updated_at": "2025-12-23T11:51:31.535Z"
+        "updated_at": "2026-03-04T08:39:50.422Z"
     },
     {
         "id": 544230,
@@ -3155,7 +3207,7 @@
         "first_name": "\u0404\u043b\u0438\u0437\u0430\u0432\u0435\u0442\u0430",
         "middle_name": "\u0421\u0435\u0440\u0433\u0456\u0457\u0432\u043d\u0430",
         "last_name": "\u0411\u0423\u0413\u0410\u0404\u041d\u041a\u041e",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "y.bugaienko@superhumans.com",
         "personal_email": "",
         "date_of_birth": null,
@@ -3467,10 +3519,13 @@
         "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCSi9xYkFNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--316d92c47fe5b88ae78d401634891cfd36ab90fa\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
         "email": "o.vavrynchuk@superhumans.com",
         "personal_email": "",
-        "date_of_birth": null,
+        "date_of_birth": "1986-11-24",
         "probation_ends_on": "2026-06-02",
         "hired_on": "2026-03-02",
-        "gender": null,
+        "gender": {
+            "id": 11467,
+            "name": "female"
+        },
         "legal_entity": null,
         "position": {
             "id": 338689,
@@ -3503,7 +3558,7 @@
             "email": "i.pshyk@superhumans.com"
         },
         "created_at": "2026-02-24T08:59:30.989Z",
-        "updated_at": "2026-02-27T12:46:12.841Z"
+        "updated_at": "2026-03-04T10:51:44.893Z"
     },
     {
         "id": 632124,
@@ -3877,7 +3932,7 @@
         "first_name": "\u041b\u0435\u0441\u044f",
         "middle_name": "\u0421\u0442\u0435\u043f\u0430\u043d\u0456\u0432\u043d\u0430",
         "last_name": "\u0412\u0415\u0420\u0425\u041e\u0414\u0410\u0419",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "l.verkhodai@superhumans.com",
         "personal_email": "",
         "date_of_birth": "1973-06-30",
@@ -4189,7 +4244,7 @@
         "first_name": "\u041f\u0430\u0432\u043b\u043e",
         "middle_name": "\u0410\u043d\u0430\u0442\u043e\u043b\u0456\u0439\u043e\u0432\u0438\u0447",
         "last_name": "\u0412\u0418\u0428\u041d\u0415\u0412\u0415\u0426\u042c\u041a\u0418\u0419",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "",
         "personal_email": "",
         "date_of_birth": "1978-07-24",
@@ -4542,8 +4597,8 @@
         "middle_name": "\u0412\u0430\u0441\u0438\u043b\u0456\u0432\u043d\u0430",
         "last_name": "\u0412\u041e\u041b\u041e\u0428\u0418\u041d",
         "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCTjlJYmdNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--faa7d702a44162188a947534addba307e95944ed\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
-        "email": "",
-        "personal_email": "volosinviktoria7@gmail.com",
+        "email": "v.voloshyn@superhumans.com",
+        "personal_email": "",
         "date_of_birth": "1996-07-19",
         "probation_ends_on": "2026-06-02",
         "hired_on": "2026-03-02",
@@ -4583,7 +4638,7 @@
             "email": "i.tyshyk@superhumans.com"
         },
         "created_at": "2026-02-26T10:06:36.802Z",
-        "updated_at": "2026-02-26T10:47:42.222Z"
+        "updated_at": "2026-03-02T07:13:11.392Z"
     },
     {
         "id": 360416,
@@ -4638,32 +4693,32 @@
         "updated_at": "2026-01-12T10:00:30.324Z"
     },
     {
-        "id": 489077,
-        "status": "employed",
+        "id": 661267,
+        "status": "probation",
         "access": true,
-        "full_name": "\u0412\u041e\u0420\u041e\u041d\u041e\u0412\u0410 \u0410\u043d\u0430\u0441\u0442\u0430\u0441\u0456\u044f",
-        "first_name": "\u0410\u043d\u0430\u0441\u0442\u0430\u0441\u0456\u044f",
-        "middle_name": "\u0406\u0432\u0430\u043d\u0456\u0432\u043d\u0430",
+        "full_name": "\u0412\u041e\u0420\u041e\u041d\u041e\u0412\u0410 \u041c\u0438\u0440\u043e\u0441\u043b\u0430\u0432\u0430",
+        "first_name": "\u041c\u0438\u0440\u043e\u0441\u043b\u0430\u0432\u0430",
+        "middle_name": "\u0412\u043e\u043b\u043e\u0434\u0438\u043c\u0438\u0440\u0456\u0432\u043d\u0430 ",
         "last_name": "\u0412\u041e\u0420\u041e\u041d\u041e\u0412\u0410",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRXZ1WUFNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e03156537ef15b6c8fad679ad93448125622f06c\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
-        "email": "a.voronova@superhumans.com",
-        "personal_email": "",
-        "date_of_birth": "1995-05-28",
-        "probation_ends_on": "2025-09-03",
-        "hired_on": "2025-06-03",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCSUI5Y0FNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e37f323635a59036122f052206af459fca1733b6\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
+        "email": "m.voronova@superhumans.com",
+        "personal_email": "miroslavaandmira@gmail.com",
+        "date_of_birth": "1999-07-22",
+        "probation_ends_on": "2026-06-10",
+        "hired_on": "2026-03-10",
         "gender": {
             "id": 11467,
             "name": "female"
         },
         "legal_entity": null,
         "position": {
-            "id": 190763,
-            "name": "\u041c\u0435\u043d\u0435\u0434\u0436\u0435\u0440 \u0437 \u043c\u0456\u0436\u043d\u0430\u0440\u043e\u0434\u043d\u0438\u0445 \u0437\u0432\u2019\u044f\u0437\u043a\u0456\u0432"
+            "id": 190693,
+            "name": "\u041b\u0456\u043a\u0430\u0440 \u0444\u0456\u0437\u0438\u0447\u043d\u043e\u0457 \u0442\u0430 \u0440\u0435\u0430\u0431\u0456\u043b\u0456\u0442\u0430\u0446\u0456\u0439\u043d\u043e\u0457 \u043c\u0435\u0434\u0438\u0446\u0438\u043d\u0438"
         },
         "job_level": null,
         "location": {
-            "id": 53759,
-            "name": "\u041b\u044c\u0432\u0456\u0432, \u0412\u0438\u043d\u043d\u0438\u043a\u0438"
+            "id": 58602,
+            "name": "\u041e\u0434\u0435\u0441\u0430"
         },
         "employment_type": {
             "id": 20495,
@@ -4672,22 +4727,22 @@
         "division": null,
         "job_profile": null,
         "department": {
-            "id": 74840,
-            "name": "\u0412\u0456\u0434\u0434\u0456\u043b \"\u041c\u0456\u0436\u043d\u0430\u0440\u043e\u0434\u043d\u043e\u0457 \u0441\u043f\u0456\u0432\u043f\u0440\u0430\u0446\u0456 \u0442\u0430 \u043d\u0430\u0432\u0447\u0430\u043d\u043d\u044f\"",
-            "parent_id": 110489,
-            "manager_id": 280451,
+            "id": 139378,
+            "name": "\u0412\u0456\u0434\u0434\u0456\u043b\u0435\u043d\u043d\u044f \"\u0426\u0435\u043d\u0442\u0440 \u0440\u0435\u0430\u0431\u0456\u043b\u0456\u0442\u0430\u0446\u0456\u0457\" \u041e\u0434\u0435\u0441\u0430",
+            "parent_id": 137215,
+            "manager_id": 642148,
             "department_level": null,
-            "created_at": "2024-02-27T14:31:25.212Z",
-            "updated_at": "2025-07-11T10:18:51.697Z"
+            "created_at": "2026-02-17T06:25:36.120Z",
+            "updated_at": "2026-02-18T12:43:19.410Z"
         },
         "reporting_to": {
-            "id": 280451,
-            "first_name": "\u041e\u043a\u0441\u0430\u043d\u0430",
-            "last_name": "\u0417\u0415\u041b\u0406\u041d\u0421\u042c\u041a\u0410 (\u0422\u0410\u0420\u0410\u041d\u0415\u041d\u041a\u041e)",
-            "email": "international@superhumans.com"
+            "id": 642148,
+            "first_name": "\u041e\u043b\u0435\u043d\u0430",
+            "last_name": "\u0422\u0410\u0420\u0410\u041a\u0410\u041d\u041e\u0412\u0410",
+            "email": "o.tarakanova@superhumans.com"
         },
-        "created_at": "2025-06-02T12:43:35.449Z",
-        "updated_at": "2026-02-03T15:13:43.733Z"
+        "created_at": "2026-03-03T07:31:40.992Z",
+        "updated_at": "2026-03-05T14:06:39.866Z"
     },
     {
         "id": 384862,
@@ -4697,7 +4752,7 @@
         "first_name": "\u041d\u0430\u0442\u0430\u043b\u0456\u044f",
         "middle_name": "\u041e\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440\u0456\u0432\u043d\u0430",
         "last_name": "\u0412\u041e\u0429\u0418\u041d\u041a\u0406\u041d\u0410",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "n.voshchynkina@superhumans.com",
         "personal_email": "n.voshchynkina@superhumans.com",
         "date_of_birth": "1975-05-11",
@@ -4957,7 +5012,7 @@
         "first_name": "\u0406\u0440\u0438\u043d\u0430",
         "middle_name": "\u041c\u0438\u0445\u0430\u0439\u043b\u0456\u0432\u043d\u0430",
         "last_name": "\u0413\u0410\u0419\u041a\u041e\u0412\u0410",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCQXF3Y0FNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--c7bab7288438056cec1b7d1312168e82cc42e39c\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
         "email": "",
         "personal_email": "",
         "date_of_birth": "1977-07-26",
@@ -4999,7 +5054,7 @@
             "email": "i.tyshyk@superhumans.com"
         },
         "created_at": "2026-02-27T13:48:20.931Z",
-        "updated_at": "2026-02-27T13:48:55.477Z"
+        "updated_at": "2026-03-03T15:54:42.824Z"
     },
     {
         "id": 344394,
@@ -5214,7 +5269,7 @@
         "first_name": "\u041e\u043b\u044c\u0433\u0430",
         "middle_name": "\u0406\u0433\u043e\u0440\u0456\u0432\u043d\u0430",
         "last_name": "\u0413\u0410\u0420\u0413\u0410\u0428",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "o.harhash@superhumans.com",
         "personal_email": "olgagargas67@gmail.com",
         "date_of_birth": "1988-10-01",
@@ -5538,8 +5593,8 @@
         },
         "legal_entity": null,
         "position": {
-            "id": 292308,
-            "name": "\u0421\u0442\u0430\u0440\u0448\u0438\u0439 \u0444\u0456\u0437\u0438\u0447\u043d\u0438\u0439 \u0442\u0435\u0440\u0430\u043f\u0435\u0432\u0442"
+            "id": 190688,
+            "name": "\u0424\u0456\u0437\u0438\u0447\u043d\u0438\u0439 \u0442\u0435\u0440\u0430\u043f\u0435\u0432\u0442"
         },
         "job_level": null,
         "location": {
@@ -5568,7 +5623,7 @@
             "email": "i.arkhypova@superhumans.com"
         },
         "created_at": "2025-05-01T19:22:26.670Z",
-        "updated_at": "2026-02-06T13:46:32.138Z"
+        "updated_at": "2026-03-03T16:44:37.211Z"
     },
     {
         "id": 474906,
@@ -5620,7 +5675,7 @@
             "email": "i.arkhypova@superhumans.com"
         },
         "created_at": "2025-05-01T19:16:58.329Z",
-        "updated_at": "2026-01-19T09:21:33.198Z"
+        "updated_at": "2026-03-06T11:06:42.091Z"
     },
     {
         "id": 512495,
@@ -5877,7 +5932,7 @@
             "email": "a.dziubenko@superhumans.com"
         },
         "created_at": "2025-10-07T07:25:25.019Z",
-        "updated_at": "2026-01-20T12:02:37.211Z"
+        "updated_at": "2026-03-03T12:01:23.439Z"
     },
     {
         "id": 484838,
@@ -6241,7 +6296,7 @@
             "email": "i.danylyshyn@superhumans.com"
         },
         "created_at": "2025-09-01T14:37:43.970Z",
-        "updated_at": "2026-02-24T12:25:10.698Z"
+        "updated_at": "2026-03-05T08:23:08.521Z"
     },
     {
         "id": 513077,
@@ -6738,7 +6793,7 @@
             "email": "international@superhumans.com"
         },
         "created_at": "2024-02-27T14:31:11.087Z",
-        "updated_at": "2026-02-23T15:50:37.861Z"
+        "updated_at": "2026-03-02T10:08:52.955Z"
     },
     {
         "id": 519143,
@@ -7656,7 +7711,7 @@
             "email": "i.arkhypova@superhumans.com"
         },
         "created_at": "2026-01-27T10:40:00.969Z",
-        "updated_at": "2026-02-04T08:15:04.825Z"
+        "updated_at": "2026-03-06T07:33:57.725Z"
     },
     {
         "id": 501103,
@@ -7812,7 +7867,7 @@
             "email": "i.bartieniev@superhumans.com"
         },
         "created_at": "2026-02-02T13:11:01.001Z",
-        "updated_at": "2026-02-16T13:47:10.735Z"
+        "updated_at": "2026-03-06T11:47:43.526Z"
     },
     {
         "id": 345158,
@@ -8853,8 +8908,8 @@
         },
         "legal_entity": null,
         "position": {
-            "id": 292308,
-            "name": "\u0421\u0442\u0430\u0440\u0448\u0438\u0439 \u0444\u0456\u0437\u0438\u0447\u043d\u0438\u0439 \u0442\u0435\u0440\u0430\u043f\u0435\u0432\u0442"
+            "id": 190688,
+            "name": "\u0424\u0456\u0437\u0438\u0447\u043d\u0438\u0439 \u0442\u0435\u0440\u0430\u043f\u0435\u0432\u0442"
         },
         "job_level": null,
         "location": {
@@ -8883,7 +8938,7 @@
             "email": "i.arkhypova@superhumans.com"
         },
         "created_at": "2025-07-30T13:54:32.371Z",
-        "updated_at": "2026-01-21T17:57:56.212Z"
+        "updated_at": "2026-03-02T15:22:54.436Z"
     },
     {
         "id": 280451,
@@ -9190,7 +9245,7 @@
     },
     {
         "id": 595419,
-        "status": "probation",
+        "status": "employed",
         "access": true,
         "full_name": "\u0406\u0412\u0410\u041d\u0415\u041d\u041a\u041e \u0414\u043c\u0438\u0442\u0440\u043e",
         "first_name": "\u0414\u043c\u0438\u0442\u0440\u043e",
@@ -9401,7 +9456,7 @@
         "first_name": "\u0404\u0432\u0433\u0435\u043d\u0456\u0439",
         "middle_name": "\u0412\u0456\u043a\u0442\u043e\u0440\u043e\u0432\u0438\u0447",
         "last_name": "\u0406\u0421\u0410\u0419\u041a\u041e",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "",
         "personal_email": "isajkoevgenij778@gmail.com",
         "date_of_birth": "1991-10-10",
@@ -9648,7 +9703,7 @@
             "email": "r.oliinyk@superhumans.com"
         },
         "created_at": "2025-06-26T08:00:22.007Z",
-        "updated_at": "2025-12-11T16:20:00.233Z"
+        "updated_at": "2026-03-06T07:19:10.415Z"
     },
     {
         "id": 513265,
@@ -9905,55 +9960,6 @@
         "updated_at": "2026-01-08T10:22:12.610Z"
     },
     {
-        "id": 637806,
-        "status": "probation",
-        "access": true,
-        "full_name": "\u041a\u0410\u0423\u0422 \u041c\u0438\u043a\u043e\u043b\u0430",
-        "first_name": "\u041c\u0438\u043a\u043e\u043b\u0430",
-        "middle_name": "\u041e\u0440\u0435\u0441\u0442\u043e\u0432\u0438\u0447",
-        "last_name": "\u041a\u0410\u0423\u0422",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
-        "email": "",
-        "personal_email": "",
-        "date_of_birth": null,
-        "probation_ends_on": "2026-03-01",
-        "hired_on": "2026-02-01",
-        "gender": null,
-        "legal_entity": null,
-        "position": {
-            "id": 334679,
-            "name": "\u041d\u0430\u0447\u0430\u043b\u044c\u043d\u0438\u043a \u0441\u043b\u0443\u0436\u0431\u0438 \u0433\u043e\u0441\u043f\u043e\u0434\u0430\u0440\u0441\u0442\u0432\u0430"
-        },
-        "job_level": null,
-        "location": {
-            "id": 53759,
-            "name": "\u041b\u044c\u0432\u0456\u0432, \u0412\u0438\u043d\u043d\u0438\u043a\u0438"
-        },
-        "employment_type": {
-            "id": 20495,
-            "name": "Full-time"
-        },
-        "division": null,
-        "job_profile": null,
-        "department": {
-            "id": 138506,
-            "name": "\u0421\u043b\u0443\u0436\u0431\u0430 \u0433\u043e\u0441\u043f\u043e\u0434\u0430\u0440\u0441\u0442\u0432\u0430",
-            "parent_id": 134459,
-            "manager_id": 280369,
-            "department_level": null,
-            "created_at": "2026-02-09T14:28:57.854Z",
-            "updated_at": "2026-02-09T14:28:57.854Z"
-        },
-        "reporting_to": {
-            "id": 604620,
-            "first_name": "\u0406\u0432\u0430\u043d",
-            "last_name": "\u0411\u0410\u0420\u0422\u0404\u041d\u0404\u0412",
-            "email": "i.bartieniev@superhumans.com"
-        },
-        "created_at": "2026-02-09T14:31:08.589Z",
-        "updated_at": "2026-02-09T14:34:46.083Z"
-    },
-    {
         "id": 280369,
         "status": "employed",
         "access": true,
@@ -10001,6 +10007,55 @@
         },
         "created_at": "2024-02-27T14:31:07.781Z",
         "updated_at": "2026-02-12T08:25:23.564Z"
+    },
+    {
+        "id": 637806,
+        "status": "employed",
+        "access": true,
+        "full_name": "\u041a\u0410\u0423\u0422 \u041c\u0438\u043a\u043e\u043b\u0430",
+        "first_name": "\u041c\u0438\u043a\u043e\u043b\u0430",
+        "middle_name": "\u041e\u0440\u0435\u0441\u0442\u043e\u0432\u0438\u0447",
+        "last_name": "\u041a\u0410\u0423\u0422",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
+        "email": "",
+        "personal_email": "",
+        "date_of_birth": null,
+        "probation_ends_on": "2026-03-01",
+        "hired_on": "2026-02-01",
+        "gender": null,
+        "legal_entity": null,
+        "position": {
+            "id": 334679,
+            "name": "\u041d\u0430\u0447\u0430\u043b\u044c\u043d\u0438\u043a \u0441\u043b\u0443\u0436\u0431\u0438 \u0433\u043e\u0441\u043f\u043e\u0434\u0430\u0440\u0441\u0442\u0432\u0430"
+        },
+        "job_level": null,
+        "location": {
+            "id": 53759,
+            "name": "\u041b\u044c\u0432\u0456\u0432, \u0412\u0438\u043d\u043d\u0438\u043a\u0438"
+        },
+        "employment_type": {
+            "id": 20495,
+            "name": "Full-time"
+        },
+        "division": null,
+        "job_profile": null,
+        "department": {
+            "id": 138506,
+            "name": "\u0421\u043b\u0443\u0436\u0431\u0430 \u0433\u043e\u0441\u043f\u043e\u0434\u0430\u0440\u0441\u0442\u0432\u0430",
+            "parent_id": 134459,
+            "manager_id": 280369,
+            "department_level": null,
+            "created_at": "2026-02-09T14:28:57.854Z",
+            "updated_at": "2026-02-09T14:28:57.854Z"
+        },
+        "reporting_to": {
+            "id": 604620,
+            "first_name": "\u0406\u0432\u0430\u043d",
+            "last_name": "\u0411\u0410\u0420\u0422\u0404\u041d\u0404\u0412",
+            "email": "i.bartieniev@superhumans.com"
+        },
+        "created_at": "2026-02-09T14:31:08.589Z",
+        "updated_at": "2026-02-09T14:34:46.083Z"
     },
     {
         "id": 280432,
@@ -10263,55 +10318,6 @@
         "updated_at": "2026-02-20T07:33:08.206Z"
     },
     {
-        "id": 541857,
-        "status": "employed",
-        "access": true,
-        "full_name": "\u041a\u0406\u0417\u041b\u0406\u0412\u0421\u042c\u041a\u0418\u0419 \u0406\u0432\u0430\u043d",
-        "first_name": "\u0406\u0432\u0430\u043d",
-        "middle_name": "\u0413\u0440\u0438\u0433\u043e\u0440\u043e\u0432\u0438\u0447",
-        "last_name": "\u041a\u0406\u0417\u041b\u0406\u0412\u0421\u042c\u041a\u0418\u0419",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCSU9OaUFJPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--1223a909beca2e840cee54220fc268c0e9bfce58\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
-        "email": "",
-        "personal_email": "",
-        "date_of_birth": "1980-11-26",
-        "probation_ends_on": "2025-12-04",
-        "hired_on": "2025-09-01",
-        "gender": null,
-        "legal_entity": null,
-        "position": {
-            "id": 234743,
-            "name": "\u0406\u043d\u0436\u0435\u043d\u0435\u0440 \u0437 \u043e\u0431\u0441\u043b\u0443\u0433\u043e\u0432\u0443\u0432\u0430\u043d\u043d\u044f \u043c\u0435\u0434\u0438\u0447\u043d\u043e\u0433\u043e \u043e\u0431\u043b\u0430\u0434\u043d\u0430\u043d\u043d\u044f"
-        },
-        "job_level": null,
-        "location": {
-            "id": 53759,
-            "name": "\u041b\u044c\u0432\u0456\u0432, \u0412\u0438\u043d\u043d\u0438\u043a\u0438"
-        },
-        "employment_type": {
-            "id": 24661,
-            "name": "\u041d\u0435\u043f\u043e\u0432\u043d\u0430 \u0437\u0430\u0439\u043d\u044f\u0442\u0456\u0441\u0442\u044c (0,5)"
-        },
-        "division": null,
-        "job_profile": null,
-        "department": {
-            "id": 74846,
-            "name": "\u0410\u0434\u043c\u0456\u043d\u0456\u0441\u0442\u0440\u0430\u0446\u0456\u044f",
-            "parent_id": null,
-            "manager_id": null,
-            "department_level": null,
-            "created_at": "2024-02-27T14:31:27.107Z",
-            "updated_at": "2024-02-27T14:31:27.107Z"
-        },
-        "reporting_to": {
-            "id": 280433,
-            "first_name": "\u0410\u043d\u0434\u0440\u0456\u0439",
-            "last_name": "\u0412\u0406\u041b\u0415\u041d\u0421\u042c\u041a\u0418\u0419",
-            "email": "andriy@superhumans.com"
-        },
-        "created_at": "2025-08-27T11:38:09.293Z",
-        "updated_at": "2025-10-02T11:21:47.735Z"
-    },
-    {
         "id": 541844,
         "status": "employed",
         "access": true,
@@ -10362,6 +10368,55 @@
         },
         "created_at": "2025-08-27T11:14:37.682Z",
         "updated_at": "2026-01-15T10:53:02.931Z"
+    },
+    {
+        "id": 541857,
+        "status": "employed",
+        "access": true,
+        "full_name": "\u041a\u0406\u0417\u041b\u0406\u0412\u0421\u042c\u041a\u0418\u0419 \u0406\u0432\u0430\u043d",
+        "first_name": "\u0406\u0432\u0430\u043d",
+        "middle_name": "\u0413\u0440\u0438\u0433\u043e\u0440\u043e\u0432\u0438\u0447",
+        "last_name": "\u041a\u0406\u0417\u041b\u0406\u0412\u0421\u042c\u041a\u0418\u0419",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCSU9OaUFJPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--1223a909beca2e840cee54220fc268c0e9bfce58\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
+        "email": "",
+        "personal_email": "",
+        "date_of_birth": "1980-11-26",
+        "probation_ends_on": "2025-12-04",
+        "hired_on": "2025-09-01",
+        "gender": null,
+        "legal_entity": null,
+        "position": {
+            "id": 234743,
+            "name": "\u0406\u043d\u0436\u0435\u043d\u0435\u0440 \u0437 \u043e\u0431\u0441\u043b\u0443\u0433\u043e\u0432\u0443\u0432\u0430\u043d\u043d\u044f \u043c\u0435\u0434\u0438\u0447\u043d\u043e\u0433\u043e \u043e\u0431\u043b\u0430\u0434\u043d\u0430\u043d\u043d\u044f"
+        },
+        "job_level": null,
+        "location": {
+            "id": 53759,
+            "name": "\u041b\u044c\u0432\u0456\u0432, \u0412\u0438\u043d\u043d\u0438\u043a\u0438"
+        },
+        "employment_type": {
+            "id": 24661,
+            "name": "\u041d\u0435\u043f\u043e\u0432\u043d\u0430 \u0437\u0430\u0439\u043d\u044f\u0442\u0456\u0441\u0442\u044c (0,5)"
+        },
+        "division": null,
+        "job_profile": null,
+        "department": {
+            "id": 74846,
+            "name": "\u0410\u0434\u043c\u0456\u043d\u0456\u0441\u0442\u0440\u0430\u0446\u0456\u044f",
+            "parent_id": null,
+            "manager_id": null,
+            "department_level": null,
+            "created_at": "2024-02-27T14:31:27.107Z",
+            "updated_at": "2024-02-27T14:31:27.107Z"
+        },
+        "reporting_to": {
+            "id": 280433,
+            "first_name": "\u0410\u043d\u0434\u0440\u0456\u0439",
+            "last_name": "\u0412\u0406\u041b\u0415\u041d\u0421\u042c\u041a\u0418\u0419",
+            "email": "andriy@superhumans.com"
+        },
+        "created_at": "2025-08-27T11:38:09.293Z",
+        "updated_at": "2025-10-02T11:21:47.735Z"
     },
     {
         "id": 280324,
@@ -10585,8 +10640,8 @@
         },
         "legal_entity": null,
         "position": {
-            "id": 190684,
-            "name": "\u0421\u0435\u0441\u0442\u0440\u0430 \u043c\u0435\u0434\u0438\u0447\u043d\u0430"
+            "id": 249328,
+            "name": "\u0421\u0435\u0441\u0442\u0440\u0430 \u043c\u0435\u0434\u0438\u0447\u043d\u0430 \u0437 \u0440\u0435\u0430\u0431\u0456\u043b\u0456\u0442\u0430\u0446\u0456\u0457"
         },
         "job_level": null,
         "location": null,
@@ -10609,7 +10664,7 @@
             "email": "i.tyshyk@superhumans.com"
         },
         "created_at": "2024-02-27T14:31:07.164Z",
-        "updated_at": "2025-12-18T14:41:03.919Z"
+        "updated_at": "2026-03-05T14:36:31.411Z"
     },
     {
         "id": 503551,
@@ -11384,7 +11439,7 @@
         "first_name": "\u0423\u043b\u044f\u043d\u0430",
         "middle_name": "\u0412\u0430\u0441\u0438\u043b\u0456\u0432\u043d\u0430",
         "last_name": "\u041a\u041e\u041c\u0411\u0415\u041b\u042c",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "u.kombel@superhumans.com",
         "personal_email": "",
         "date_of_birth": "2000-05-14",
@@ -11632,7 +11687,7 @@
         "first_name": "\u0410\u043d\u0434\u0440\u0456\u0439",
         "middle_name": "\u0412\u043e\u043b\u043e\u0434\u0438\u043c\u0438\u0440\u043e\u0432\u0438\u0447 ",
         "last_name": "\u041a\u041e\u041f\u0427\u0410\u041a",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "",
         "personal_email": "",
         "date_of_birth": "1978-10-07",
@@ -11684,7 +11739,7 @@
         "first_name": "\u0422\u0435\u0442\u044f\u043d\u0430",
         "middle_name": "\u0406\u0432\u0430\u043d\u0456\u0432\u043d\u0430",
         "last_name": "\u041a\u041e\u0420\u041e\u0422\u041a\u0410",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "t.korotka@superhumans.com",
         "personal_email": "",
         "date_of_birth": "1993-09-26",
@@ -11824,7 +11879,7 @@
             "email": "r.oliinyk@superhumans.com"
         },
         "created_at": "2024-02-27T14:31:06.792Z",
-        "updated_at": "2026-01-14T17:54:13.242Z"
+        "updated_at": "2026-03-05T07:28:22.829Z"
     },
     {
         "id": 561271,
@@ -13011,7 +13066,7 @@
             "email": "s.bui@superhumans.com"
         },
         "created_at": "2024-07-09T11:39:10.289Z",
-        "updated_at": "2026-02-24T09:50:23.475Z"
+        "updated_at": "2026-03-03T14:20:42.374Z"
     },
     {
         "id": 384878,
@@ -13675,7 +13730,7 @@
             "email": "o.savchyn@superhumans.com"
         },
         "created_at": "2026-01-26T15:48:24.304Z",
-        "updated_at": "2026-02-24T13:25:32.362Z"
+        "updated_at": "2026-03-06T10:02:27.204Z"
     },
     {
         "id": 280441,
@@ -14036,7 +14091,7 @@
             "email": "s.nekristov@superhumans.com"
         },
         "created_at": "2025-10-31T14:01:28.369Z",
-        "updated_at": "2026-02-24T08:25:35.325Z"
+        "updated_at": "2026-03-03T12:49:52.664Z"
     },
     {
         "id": 348739,
@@ -14089,6 +14144,55 @@
         },
         "created_at": "2024-08-13T14:03:19.910Z",
         "updated_at": "2025-10-23T00:11:15.172Z"
+    },
+    {
+        "id": 663839,
+        "status": "probation",
+        "access": true,
+        "full_name": "\u041b\u0423\u041a\u0410 \u042f\u0440\u043e\u043c\u0438\u0440",
+        "first_name": "\u042f\u0440\u043e\u043c\u0438\u0440",
+        "middle_name": "\u042e\u043b\u0456\u0430\u043d\u043e\u0432\u0438\u0447 ",
+        "last_name": "\u041b\u0423\u041a\u0410",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCTGFlY2dNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--1bff48bb469e3f7ad42645e36b8e60a74fea9785\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
+        "email": "",
+        "personal_email": "yaromyrluka@gmail.com",
+        "date_of_birth": null,
+        "probation_ends_on": "2026-06-09",
+        "hired_on": "2026-03-09",
+        "gender": null,
+        "legal_entity": null,
+        "position": {
+            "id": 340367,
+            "name": "\u0410\u0441\u0438\u0441\u0442\u0435\u043d\u0442 \u0444\u0430\u0445\u0456\u0432\u0446\u044f \u043a\u0430\u0431\u0456\u043d\u0435\u0442\u0443 \u0430\u0441\u0438\u0441\u0442\u0432\u0438\u043d\u0438\u0445 \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0456\u0439"
+        },
+        "job_level": null,
+        "location": {
+            "id": 53759,
+            "name": "\u041b\u044c\u0432\u0456\u0432, \u0412\u0438\u043d\u043d\u0438\u043a\u0438"
+        },
+        "employment_type": {
+            "id": 24661,
+            "name": "\u041d\u0435\u043f\u043e\u0432\u043d\u0430 \u0437\u0430\u0439\u043d\u044f\u0442\u0456\u0441\u0442\u044c (0,5)"
+        },
+        "division": null,
+        "job_profile": null,
+        "department": {
+            "id": 74827,
+            "name": "\u0412\u0456\u0434\u0434\u0456\u043b\u0435\u043d\u043d\u044f \"\u0426\u0435\u043d\u0442\u0440 \u0440\u0435\u0430\u0431\u0456\u043b\u0456\u0442\u0430\u0446\u0456\u0457\"",
+            "parent_id": 110489,
+            "manager_id": 280344,
+            "department_level": null,
+            "created_at": "2024-02-27T14:31:16.023Z",
+            "updated_at": "2025-07-11T10:12:16.843Z"
+        },
+        "reporting_to": {
+            "id": 339850,
+            "first_name": "\u041d\u0456\u043a\u0456\u0442\u0430",
+            "last_name": "\u0411\u0415\u0420\u0414\u041d\u0406\u041a\u041e\u0412",
+            "email": "n.berdnikov@superhumans.com"
+        },
+        "created_at": "2026-03-06T07:03:13.217Z",
+        "updated_at": "2026-03-06T07:03:30.048Z"
     },
     {
         "id": 379474,
@@ -14697,7 +14801,7 @@
             "email": "m.kaut@superhumans.com"
         },
         "created_at": "2024-02-27T14:31:07.726Z",
-        "updated_at": "2026-02-27T05:49:07.024Z"
+        "updated_at": "2026-03-02T18:47:39.818Z"
     },
     {
         "id": 413173,
@@ -14759,7 +14863,7 @@
         "first_name": "\u0412\u0456\u0442\u0430\u043b\u0456\u0439",
         "middle_name": "\u0412\u0430\u0441\u0438\u043b\u044c\u043e\u0432\u0438\u0447",
         "last_name": "\u041c\u0410\u0420\u0427\u0415\u041d\u041a\u041e",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "marchenko.rehabilitologist@superhumans.com",
         "personal_email": "",
         "date_of_birth": "1993-12-26",
@@ -15003,7 +15107,7 @@
             "email": "a.fenko@superhumans.com"
         },
         "created_at": "2026-01-14T12:05:40.320Z",
-        "updated_at": "2026-02-23T09:06:05.259Z"
+        "updated_at": "2026-03-06T10:31:25.246Z"
     },
     {
         "id": 280342,
@@ -15153,7 +15257,7 @@
             "email": "k.barsukova@superhumans.com"
         },
         "created_at": "2026-02-26T15:07:54.166Z",
-        "updated_at": "2026-02-27T10:23:56.627Z"
+        "updated_at": "2026-03-05T09:35:49.281Z"
     },
     {
         "id": 379701,
@@ -15316,7 +15420,7 @@
         "first_name": "\u041d\u0430\u0442\u0430\u043b\u0456\u044f",
         "middle_name": "\u0412\u043e\u043b\u043e\u0434\u0438\u043c\u0438\u0440\u0456\u0432\u043d\u0430",
         "last_name": "\u041c\u0415\u041b\u042c\u041d\u0418\u0427\u0423\u041a",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "",
         "personal_email": "",
         "date_of_birth": "1971-09-04",
@@ -15413,6 +15517,58 @@
         "updated_at": "2026-01-30T12:20:53.923Z"
     },
     {
+        "id": 662667,
+        "status": "probation",
+        "access": true,
+        "full_name": "\u041c\u0418\u041a\u0418\u0422\u0418\u041d \u041e\u043a\u0441\u0430\u043d\u0430",
+        "first_name": "\u041e\u043a\u0441\u0430\u043d\u0430",
+        "middle_name": "\u041e\u043b\u0435\u0433\u0456\u0432\u043d\u0430",
+        "last_name": "\u041c\u0418\u041a\u0418\u0422\u0418\u041d",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
+        "email": "",
+        "personal_email": "mikitin907@gmail.com",
+        "date_of_birth": null,
+        "probation_ends_on": "2026-06-10",
+        "hired_on": "2026-03-10",
+        "gender": {
+            "id": 11467,
+            "name": "female"
+        },
+        "legal_entity": null,
+        "position": {
+            "id": 190682,
+            "name": "\u0421\u0435\u0441\u0442\u0440\u0430 \u043c\u0435\u0434\u0438\u0447\u043d\u0430 \u0441\u0442\u0430\u0446\u0456\u043e\u043d\u0430\u0440\u0443"
+        },
+        "job_level": null,
+        "location": {
+            "id": 53759,
+            "name": "\u041b\u044c\u0432\u0456\u0432, \u0412\u0438\u043d\u043d\u0438\u043a\u0438"
+        },
+        "employment_type": {
+            "id": 20495,
+            "name": "Full-time"
+        },
+        "division": null,
+        "job_profile": null,
+        "department": {
+            "id": 74826,
+            "name": "\u0412\u0456\u0434\u0434\u0456\u043b\u0435\u043d\u043d\u044f \"\u0426\u0435\u043d\u0442\u0440 \u0440\u0435\u043a\u043e\u043d\u0441\u0442\u0440\u0443\u043a\u0442\u0438\u0432\u043d\u043e\u0457 \u0442\u0430 \u043f\u043b\u0430\u0441\u0442\u0438\u0447\u043d\u043e\u0457 \u0445\u0456\u0440\u0443\u0440\u0433\u0456\u0457\"",
+            "parent_id": 110489,
+            "manager_id": 339653,
+            "department_level": null,
+            "created_at": "2024-02-27T14:31:12.051Z",
+            "updated_at": "2025-12-17T09:56:24.080Z"
+        },
+        "reporting_to": {
+            "id": 280305,
+            "first_name": "\u0406\u0440\u0438\u043d\u0430",
+            "last_name": "\u0422\u0418\u0428\u0418\u041a",
+            "email": "i.tyshyk@superhumans.com"
+        },
+        "created_at": "2026-03-04T13:30:44.014Z",
+        "updated_at": "2026-03-04T13:31:17.955Z"
+    },
+    {
         "id": 630748,
         "status": "employed",
         "access": true,
@@ -15420,7 +15576,7 @@
         "first_name": "\u041f\u0435\u0442\u0440\u043e",
         "middle_name": "\u0412\u0430\u0441\u0438\u043b\u044c\u043e\u0432\u0438\u0447",
         "last_name": "\u041c\u0418\u0420\u041a\u0410",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "p.myrka@superhumans.com",
         "personal_email": "",
         "date_of_birth": "1975-12-07",
@@ -15514,7 +15670,7 @@
             "email": "i.pshyk@superhumans.com"
         },
         "created_at": "2025-02-21T08:56:36.911Z",
-        "updated_at": "2026-02-11T09:45:53.930Z"
+        "updated_at": "2026-03-02T10:56:07.795Z"
     },
     {
         "id": 280356,
@@ -15772,6 +15928,58 @@
         },
         "created_at": "2025-05-01T12:09:46.162Z",
         "updated_at": "2025-12-15T11:50:38.481Z"
+    },
+    {
+        "id": 660352,
+        "status": "probation",
+        "access": true,
+        "full_name": "\u041c\u0423\u0420\u0418\u041d \u041e\u043a\u0441\u0430\u043d\u0430",
+        "first_name": "\u041e\u043a\u0441\u0430\u043d\u0430",
+        "middle_name": "\u041c\u0438\u0445\u0430\u0439\u043b\u0456\u0432\u043d\u0430",
+        "last_name": "\u041c\u0423\u0420\u0418\u041d",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCQnF3Y0FNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--da0b43e2f787eb312400f721e4c6b5594ea923b7\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
+        "email": "",
+        "personal_email": "",
+        "date_of_birth": "1973-12-13",
+        "probation_ends_on": "2026-06-03",
+        "hired_on": "2026-03-03",
+        "gender": {
+            "id": 11467,
+            "name": "female"
+        },
+        "legal_entity": null,
+        "position": {
+            "id": 190683,
+            "name": "\u041c\u043e\u043b\u043e\u0434\u0448\u0430 \u043c\u0435\u0434\u0438\u0447\u043d\u0430 \u0441\u0435\u0441\u0442\u0440\u0430 \u0437 \u0434\u043e\u0433\u043b\u044f\u0434\u0443 \u0437\u0430 \u0445\u0432\u043e\u0440\u0438\u043c\u0438"
+        },
+        "job_level": null,
+        "location": {
+            "id": 53759,
+            "name": "\u041b\u044c\u0432\u0456\u0432, \u0412\u0438\u043d\u043d\u0438\u043a\u0438"
+        },
+        "employment_type": {
+            "id": 20495,
+            "name": "Full-time"
+        },
+        "division": null,
+        "job_profile": null,
+        "department": {
+            "id": 74826,
+            "name": "\u0412\u0456\u0434\u0434\u0456\u043b\u0435\u043d\u043d\u044f \"\u0426\u0435\u043d\u0442\u0440 \u0440\u0435\u043a\u043e\u043d\u0441\u0442\u0440\u0443\u043a\u0442\u0438\u0432\u043d\u043e\u0457 \u0442\u0430 \u043f\u043b\u0430\u0441\u0442\u0438\u0447\u043d\u043e\u0457 \u0445\u0456\u0440\u0443\u0440\u0433\u0456\u0457\"",
+            "parent_id": 110489,
+            "manager_id": 339653,
+            "department_level": null,
+            "created_at": "2024-02-27T14:31:12.051Z",
+            "updated_at": "2025-12-17T09:56:24.080Z"
+        },
+        "reporting_to": {
+            "id": 280305,
+            "first_name": "\u0406\u0440\u0438\u043d\u0430",
+            "last_name": "\u0422\u0418\u0428\u0418\u041a",
+            "email": "i.tyshyk@superhumans.com"
+        },
+        "created_at": "2026-03-02T09:59:05.267Z",
+        "updated_at": "2026-03-03T15:55:24.576Z"
     },
     {
         "id": 280359,
@@ -16038,8 +16246,8 @@
         },
         "legal_entity": null,
         "position": {
-            "id": 292306,
-            "name": "\u0421\u0442\u0430\u0440\u0448\u0438\u0439 \u0435\u0440\u0433\u043e\u0442\u0435\u0440\u0430\u043f\u0435\u0432\u0442"
+            "id": 190686,
+            "name": "\u0415\u0440\u0433\u043e\u0442\u0435\u0440\u0430\u043f\u0435\u0432\u0442"
         },
         "job_level": null,
         "location": {
@@ -16068,7 +16276,7 @@
             "email": "i.arkhypova@superhumans.com"
         },
         "created_at": "2025-09-03T13:04:30.385Z",
-        "updated_at": "2026-01-05T09:13:23.104Z"
+        "updated_at": "2026-03-02T15:22:33.856Z"
     },
     {
         "id": 559160,
@@ -16381,6 +16589,58 @@
         },
         "created_at": "2024-11-29T08:02:15.320Z",
         "updated_at": "2025-12-11T15:24:32.078Z"
+    },
+    {
+        "id": 663609,
+        "status": "probation",
+        "access": true,
+        "full_name": "\u041d\u0406\u041a\u041e\u041b\u0410\u0404\u0412 \u041c\u0438\u043a\u0438\u0442\u0430",
+        "first_name": "\u041c\u0438\u043a\u0438\u0442\u0430",
+        "middle_name": "\u0410\u043d\u0430\u0442\u043e\u043b\u0456\u0439\u043e\u0432\u0438\u0447 ",
+        "last_name": "\u041d\u0406\u041a\u041e\u041b\u0410\u0404\u0412",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRVl5Y2dNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--c405ce79593fd5cef7ae3a0d12ec9212b479b4bd\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
+        "email": "",
+        "personal_email": "nnikolaiev7@gmail.com",
+        "date_of_birth": "2002-11-03",
+        "probation_ends_on": "2026-06-09",
+        "hired_on": "2026-03-09",
+        "gender": {
+            "id": 11466,
+            "name": "male"
+        },
+        "legal_entity": null,
+        "position": {
+            "id": 328526,
+            "name": "\u041f\u043e\u043c\u0456\u0447\u043d\u0438\u043a \u0442\u0435\u0445\u043d\u0456\u043a\u0430-\u043f\u0440\u043e\u0442\u0435\u0437\u0438\u0441\u0442\u0430-\u043e\u0440\u0442\u0435\u0437\u0438\u0441\u0442\u0430"
+        },
+        "job_level": null,
+        "location": {
+            "id": 58602,
+            "name": "\u041e\u0434\u0435\u0441\u0430"
+        },
+        "employment_type": {
+            "id": 20495,
+            "name": "Full-time"
+        },
+        "division": null,
+        "job_profile": null,
+        "department": {
+            "id": 139379,
+            "name": "\u0412\u0456\u0434\u0434\u0456\u043b\u0435\u043d\u043d\u044f \"\u0426\u0435\u043d\u0442\u0440 \u043f\u0440\u043e\u0442\u0435\u0437\u0443\u0432\u0430\u043d\u043d\u044f\" \u041e\u0434\u0435\u0441\u0430",
+            "parent_id": 137215,
+            "manager_id": null,
+            "department_level": null,
+            "created_at": "2026-02-17T06:25:56.010Z",
+            "updated_at": "2026-02-17T06:25:56.010Z"
+        },
+        "reporting_to": {
+            "id": 475524,
+            "first_name": "\u0412\u043b\u0430\u0434\u0438\u0441\u043b\u0430\u0432",
+            "last_name": "\u0420\u041e\u0419\u041a\u041e",
+            "email": "v.royko@superhumans.com"
+        },
+        "created_at": "2026-03-05T15:13:09.188Z",
+        "updated_at": "2026-03-05T15:19:09.637Z"
     },
     {
         "id": 466365,
@@ -16907,7 +17167,7 @@
         "first_name": "\u0411\u043e\u0433\u0434\u0430\u043d\u0430",
         "middle_name": "\u041c\u0438\u0445\u0430\u0439\u043b\u0456\u0432\u043d\u0430",
         "last_name": "\u041e\u043b\u0456\u0439\u043d\u0438\u043a",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "b.oliinyk@superhumans.com",
         "personal_email": "b.oliinyk@superhumans.com",
         "date_of_birth": "1969-01-01",
@@ -17479,8 +17739,8 @@
         },
         "legal_entity": null,
         "position": {
-            "id": 292306,
-            "name": "\u0421\u0442\u0430\u0440\u0448\u0438\u0439 \u0435\u0440\u0433\u043e\u0442\u0435\u0440\u0430\u043f\u0435\u0432\u0442"
+            "id": 190686,
+            "name": "\u0415\u0440\u0433\u043e\u0442\u0435\u0440\u0430\u043f\u0435\u0432\u0442"
         },
         "job_level": null,
         "location": {
@@ -17509,7 +17769,7 @@
             "email": "i.arkhypova@superhumans.com"
         },
         "created_at": "2025-05-09T11:33:54.568Z",
-        "updated_at": "2025-12-24T12:55:06.512Z"
+        "updated_at": "2026-03-02T15:22:10.968Z"
     },
     {
         "id": 540705,
@@ -17665,7 +17925,7 @@
             "email": "i.bartieniev@superhumans.com"
         },
         "created_at": "2024-11-11T09:14:07.129Z",
-        "updated_at": "2026-02-09T14:40:53.984Z"
+        "updated_at": "2026-03-02T13:04:34.013Z"
     },
     {
         "id": 578279,
@@ -17769,7 +18029,7 @@
             "email": "i.bartieniev@superhumans.com"
         },
         "created_at": "2024-11-11T09:25:25.775Z",
-        "updated_at": "2026-02-09T14:42:24.618Z"
+        "updated_at": "2026-03-02T14:03:59.098Z"
     },
     {
         "id": 353671,
@@ -17818,7 +18078,7 @@
             "email": "i.pshyk@superhumans.com"
         },
         "created_at": "2024-08-27T13:45:17.357Z",
-        "updated_at": "2026-01-06T10:09:09.149Z"
+        "updated_at": "2026-03-04T00:10:10.657Z"
     },
     {
         "id": 280375,
@@ -18381,58 +18641,6 @@
         "updated_at": "2025-10-22T18:18:12.539Z"
     },
     {
-        "id": 488273,
-        "status": "employed",
-        "access": true,
-        "full_name": "\u041f\u0406\u0421\u0422\u0415\u041b\u0415\u0412 \u0421\u0435\u0440\u0433\u0456\u0439",
-        "first_name": "\u0421\u0435\u0440\u0433\u0456\u0439",
-        "middle_name": "\u041e\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440\u043e\u0432\u0438\u0447",
-        "last_name": "\u041f\u0406\u0421\u0422\u0415\u041b\u0415\u0412",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRU5YYXdNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--dcc843bbc3f854db29f4f8d8c21a42f72468c5d4\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
-        "email": "s.pistelev@superhumans.com",
-        "personal_email": "",
-        "date_of_birth": "1991-05-06",
-        "probation_ends_on": "2025-09-04",
-        "hired_on": "2025-06-04",
-        "gender": {
-            "id": 11466,
-            "name": "male"
-        },
-        "legal_entity": null,
-        "position": {
-            "id": 292304,
-            "name": "\u0417\u0430\u0441\u0442\u0443\u043f\u043d\u0438\u043a \u0434\u0438\u0440\u0435\u043a\u0442\u043e\u0440\u0430 \u0412\u0421\u041f \"\u0412\u0456\u0434\u0434\u0456\u043b\u0435\u043d\u043d\u044f \"\u041c\u0426 \u0411\u041e \"\u0411\u0424 \"\u0421\u0423\u041f\u0415\u0420\u041b\u042e\u0414\u0418\" \u0437 \u0433\u043e\u0441\u043f\u043e\u0434\u0430\u0440\u0441\u0442\u0432\u0430 \u0442\u0430 \u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u0443"
-        },
-        "job_level": null,
-        "location": {
-            "id": 58604,
-            "name": "\u0414\u043d\u0456\u043f\u0440\u043e"
-        },
-        "employment_type": {
-            "id": 20495,
-            "name": "Full-time"
-        },
-        "division": null,
-        "job_profile": null,
-        "department": {
-            "id": 139885,
-            "name": "\u0422\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u043d\u0438\u0439 \u0432\u0456\u0434\u0434\u0456\u043b \u0414\u043d\u0456\u043f\u0440\u043e",
-            "parent_id": 110333,
-            "manager_id": 488273,
-            "department_level": null,
-            "created_at": "2026-02-20T07:26:33.428Z",
-            "updated_at": "2026-02-20T07:28:14.895Z"
-        },
-        "reporting_to": {
-            "id": 473184,
-            "first_name": "\u041c\u0430\u0440'\u044f\u043d\u0430",
-            "last_name": "\u041b\u041e\u0413\u0423\u041d\u041e\u0412\u0410",
-            "email": "m.lohunova@superhumans.com"
-        },
-        "created_at": "2025-05-30T12:25:04.321Z",
-        "updated_at": "2026-02-20T09:55:26.070Z"
-    },
-    {
         "id": 653596,
         "status": "employed",
         "access": true,
@@ -18483,6 +18691,58 @@
         },
         "created_at": "2026-02-20T07:05:36.104Z",
         "updated_at": "2026-02-20T07:13:41.287Z"
+    },
+    {
+        "id": 488273,
+        "status": "employed",
+        "access": true,
+        "full_name": "\u041f\u0406\u0421\u0422\u0415\u041b\u0415\u0412 \u0421\u0435\u0440\u0433\u0456\u0439",
+        "first_name": "\u0421\u0435\u0440\u0433\u0456\u0439",
+        "middle_name": "\u041e\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440\u043e\u0432\u0438\u0447",
+        "last_name": "\u041f\u0406\u0421\u0422\u0415\u041b\u0415\u0412",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRU5YYXdNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--dcc843bbc3f854db29f4f8d8c21a42f72468c5d4\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
+        "email": "s.pistelev@superhumans.com",
+        "personal_email": "",
+        "date_of_birth": "1991-05-06",
+        "probation_ends_on": "2025-09-04",
+        "hired_on": "2025-06-04",
+        "gender": {
+            "id": 11466,
+            "name": "male"
+        },
+        "legal_entity": null,
+        "position": {
+            "id": 292304,
+            "name": "\u0417\u0430\u0441\u0442\u0443\u043f\u043d\u0438\u043a \u0434\u0438\u0440\u0435\u043a\u0442\u043e\u0440\u0430 \u0412\u0421\u041f \"\u0412\u0456\u0434\u0434\u0456\u043b\u0435\u043d\u043d\u044f \"\u041c\u0426 \u0411\u041e \"\u0411\u0424 \"\u0421\u0423\u041f\u0415\u0420\u041b\u042e\u0414\u0418\" \u0437 \u0433\u043e\u0441\u043f\u043e\u0434\u0430\u0440\u0441\u0442\u0432\u0430 \u0442\u0430 \u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u0443"
+        },
+        "job_level": null,
+        "location": {
+            "id": 58604,
+            "name": "\u0414\u043d\u0456\u043f\u0440\u043e"
+        },
+        "employment_type": {
+            "id": 20495,
+            "name": "Full-time"
+        },
+        "division": null,
+        "job_profile": null,
+        "department": {
+            "id": 139885,
+            "name": "\u0422\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u043d\u0438\u0439 \u0432\u0456\u0434\u0434\u0456\u043b \u0414\u043d\u0456\u043f\u0440\u043e",
+            "parent_id": 110333,
+            "manager_id": 488273,
+            "department_level": null,
+            "created_at": "2026-02-20T07:26:33.428Z",
+            "updated_at": "2026-02-20T07:28:14.895Z"
+        },
+        "reporting_to": {
+            "id": 473184,
+            "first_name": "\u041c\u0430\u0440'\u044f\u043d\u0430",
+            "last_name": "\u041b\u041e\u0413\u0423\u041d\u041e\u0412\u0410",
+            "email": "m.lohunova@superhumans.com"
+        },
+        "created_at": "2025-05-30T12:25:04.321Z",
+        "updated_at": "2026-02-20T09:55:26.070Z"
     },
     {
         "id": 280345,
@@ -18896,7 +19156,7 @@
         "first_name": "\u041c\u0438\u0445\u0430\u0439\u043b\u043e",
         "middle_name": "\u0420\u043e\u043c\u0430\u043d\u043e\u0432\u0438\u0447",
         "last_name": "\u041f\u041e\u0427\u0418\u041d\u041e\u041a",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "m.pochynok@superhumans.com",
         "personal_email": "m.pochynok@superhumans.com",
         "date_of_birth": "1964-07-30",
@@ -20131,6 +20391,58 @@
         "updated_at": "2026-01-08T06:35:47.763Z"
     },
     {
+        "id": 660188,
+        "status": "probation",
+        "access": true,
+        "full_name": "\u0420\u0423\u0414\u0415\u041d\u041a\u041e \u041e\u043b\u0435\u043a\u0441\u0456\u0439",
+        "first_name": "\u041e\u043b\u0435\u043a\u0441\u0456\u0439",
+        "middle_name": "\u0412\u0430\u0441\u0438\u043b\u044c\u043e\u0432\u0438\u0447",
+        "last_name": "\u0420\u0423\u0414\u0415\u041d\u041a\u041e",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRisyYndNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--36d6b3ef3b8016463a8b29cf884593e8974083b1\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
+        "email": "ol.rudenko@superhumans.com",
+        "personal_email": "",
+        "date_of_birth": "1996-01-13",
+        "probation_ends_on": "2026-06-02",
+        "hired_on": "2026-03-02",
+        "gender": {
+            "id": 11466,
+            "name": "male"
+        },
+        "legal_entity": null,
+        "position": {
+            "id": 328526,
+            "name": "\u041f\u043e\u043c\u0456\u0447\u043d\u0438\u043a \u0442\u0435\u0445\u043d\u0456\u043a\u0430-\u043f\u0440\u043e\u0442\u0435\u0437\u0438\u0441\u0442\u0430-\u043e\u0440\u0442\u0435\u0437\u0438\u0441\u0442\u0430"
+        },
+        "job_level": null,
+        "location": {
+            "id": 58602,
+            "name": "\u041e\u0434\u0435\u0441\u0430"
+        },
+        "employment_type": {
+            "id": 20495,
+            "name": "Full-time"
+        },
+        "division": null,
+        "job_profile": null,
+        "department": {
+            "id": 139379,
+            "name": "\u0412\u0456\u0434\u0434\u0456\u043b\u0435\u043d\u043d\u044f \"\u0426\u0435\u043d\u0442\u0440 \u043f\u0440\u043e\u0442\u0435\u0437\u0443\u0432\u0430\u043d\u043d\u044f\" \u041e\u0434\u0435\u0441\u0430",
+            "parent_id": 137215,
+            "manager_id": null,
+            "department_level": null,
+            "created_at": "2026-02-17T06:25:56.010Z",
+            "updated_at": "2026-02-17T06:25:56.010Z"
+        },
+        "reporting_to": {
+            "id": 475524,
+            "first_name": "\u0412\u043b\u0430\u0434\u0438\u0441\u043b\u0430\u0432",
+            "last_name": "\u0420\u041e\u0419\u041a\u041e",
+            "email": "v.royko@superhumans.com"
+        },
+        "created_at": "2026-03-02T06:44:13.664Z",
+        "updated_at": "2026-03-02T07:42:47.379Z"
+    },
+    {
         "id": 578369,
         "status": "employed",
         "access": true,
@@ -20248,8 +20560,8 @@
         },
         "legal_entity": null,
         "position": {
-            "id": 292308,
-            "name": "\u0421\u0442\u0430\u0440\u0448\u0438\u0439 \u0444\u0456\u0437\u0438\u0447\u043d\u0438\u0439 \u0442\u0435\u0440\u0430\u043f\u0435\u0432\u0442"
+            "id": 190688,
+            "name": "\u0424\u0456\u0437\u0438\u0447\u043d\u0438\u0439 \u0442\u0435\u0440\u0430\u043f\u0435\u0432\u0442"
         },
         "job_level": null,
         "location": {
@@ -20278,7 +20590,7 @@
             "email": "i.arkhypova@superhumans.com"
         },
         "created_at": "2025-05-09T07:38:18.594Z",
-        "updated_at": "2026-01-05T13:32:01.217Z"
+        "updated_at": "2026-03-02T15:17:50.726Z"
     },
     {
         "id": 371281,
@@ -20636,7 +20948,7 @@
             "email": "i.tyshyk@superhumans.com"
         },
         "created_at": "2025-06-11T10:41:11.909Z",
-        "updated_at": "2026-02-04T10:02:52.798Z"
+        "updated_at": "2026-03-02T07:53:32.358Z"
     },
     {
         "id": 604614,
@@ -20893,7 +21205,7 @@
             "email": "v.royko@superhumans.com"
         },
         "created_at": "2024-09-30T12:18:10.367Z",
-        "updated_at": "2025-10-27T07:13:23.478Z"
+        "updated_at": "2026-03-02T17:03:06.783Z"
     },
     {
         "id": 399538,
@@ -21205,7 +21517,7 @@
             "email": "a.fenko@superhumans.com"
         },
         "created_at": "2024-10-25T20:05:24.737Z",
-        "updated_at": "2026-02-27T12:02:55.393Z"
+        "updated_at": "2026-03-06T11:01:14.467Z"
     },
     {
         "id": 280430,
@@ -21561,6 +21873,58 @@
         },
         "created_at": "2024-02-27T14:31:11.832Z",
         "updated_at": "2026-01-07T19:00:07.384Z"
+    },
+    {
+        "id": 660259,
+        "status": "probation",
+        "access": true,
+        "full_name": "\u0421\u0418\u0422\u0410\u0420\u0423\u041a \u041c\u0430\u043a\u0441\u0438\u043c",
+        "first_name": "\u041c\u0430\u043a\u0441\u0438\u043c",
+        "middle_name": "\u041e\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440\u043e\u0432\u0438\u0447 ",
+        "last_name": "\u0421\u0418\u0422\u0410\u0420\u0423\u041a",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
+        "email": "",
+        "personal_email": "makssitaryk82@gmail.com",
+        "date_of_birth": "1982-06-06",
+        "probation_ends_on": "2026-05-26",
+        "hired_on": "2026-02-26",
+        "gender": {
+            "id": 11466,
+            "name": "male"
+        },
+        "legal_entity": null,
+        "position": {
+            "id": 339997,
+            "name": "\u0412\u0438\u0431\u0438\u0432\u0430\u043b\u044c\u043d\u0438\u043a \u0432\u0438\u0440\u043e\u0431\u0456\u0432 \u0456\u0437 \u0433\u0456\u043f\u0441\u043e\u0432\u0438\u0445 \u0444\u043e\u0440\u043c"
+        },
+        "job_level": null,
+        "location": {
+            "id": 53759,
+            "name": "\u041b\u044c\u0432\u0456\u0432, \u0412\u0438\u043d\u043d\u0438\u043a\u0438"
+        },
+        "employment_type": {
+            "id": 24661,
+            "name": "\u041d\u0435\u043f\u043e\u0432\u043d\u0430 \u0437\u0430\u0439\u043d\u044f\u0442\u0456\u0441\u0442\u044c (0,5)"
+        },
+        "division": null,
+        "job_profile": null,
+        "department": {
+            "id": 74833,
+            "name": "\u0412\u0456\u0434\u0434\u0456\u043b\u0435\u043d\u043d\u044f \"\u0426\u0435\u043d\u0442\u0440 \u043f\u0440\u043e\u0442\u0435\u0437\u0443\u0432\u0430\u043d\u043d\u044f\"",
+            "parent_id": 110489,
+            "manager_id": 475524,
+            "department_level": null,
+            "created_at": "2024-02-27T14:31:19.571Z",
+            "updated_at": "2025-08-01T06:59:32.610Z"
+        },
+        "reporting_to": {
+            "id": 475524,
+            "first_name": "\u0412\u043b\u0430\u0434\u0438\u0441\u043b\u0430\u0432",
+            "last_name": "\u0420\u041e\u0419\u041a\u041e",
+            "email": "v.royko@superhumans.com"
+        },
+        "created_at": "2026-03-02T08:46:30.911Z",
+        "updated_at": "2026-03-02T09:05:28.251Z"
     },
     {
         "id": 435567,
@@ -21931,7 +22295,7 @@
         "first_name": "\u0412\u0456\u0442\u0430\u043b\u0456\u0439",
         "middle_name": "",
         "last_name": "\u0421\u041c\u041e\u041a\u0412\u0406\u041d",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "v.smokvin@superhumans.com",
         "personal_email": "",
         "date_of_birth": null,
@@ -22429,7 +22793,7 @@
         "first_name": "\u0421\u0435\u0440\u0433\u0456\u0439",
         "middle_name": "\u041e\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440\u043e\u0432\u0438\u0447",
         "last_name": "\u0421\u0422\u0415\u041f\u0410\u041d\u041e\u0412",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "s.stepanov@superhumans.com",
         "personal_email": "",
         "date_of_birth": "1978-11-13",
@@ -22637,7 +23001,7 @@
         "first_name": "\u0417\u0456\u043d\u043e\u0432\u0456\u0439",
         "middle_name": "\u041c\u0438\u0445\u0430\u0439\u043b\u043e\u0432\u0438\u0447",
         "last_name": "\u0421\u0422\u041e\u041b\u042f\u0420",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "z.stoliar@superhumans.com",
         "personal_email": "z.stoliar@superhumans.com",
         "date_of_birth": "1963-08-24",
@@ -23248,6 +23612,58 @@
         "updated_at": "2026-01-05T10:53:33.671Z"
     },
     {
+        "id": 660287,
+        "status": "probation",
+        "access": true,
+        "full_name": "\u0422\u0415\u0420\u0415\u0425 \u0406\u0440\u0438\u043d\u0430",
+        "first_name": "\u0406\u0440\u0438\u043d\u0430",
+        "middle_name": "\u041e\u043b\u0435\u043a\u0441\u0456\u0457\u0432\u043d\u0430 ",
+        "last_name": "\u0422\u0415\u0420\u0415\u0425",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCTHpJYndNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--5f50c8ed8c807f7383efd8f98d83f0265bc0c735\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--808f65a1ff30a4a6d4fa26aa8bb792611f542fec\/%D0%A2%D0%95%D0%A0%D0%95%D0%A5%20%D0%86%D1%80%D0%B8%D0%BD%D0%B0%20%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D1%96%D1%97%D0%B2%D0%BD%D0%B0.jpg?expires_in=86400",
+        "email": "i.terekh@superhumans.com",
+        "personal_email": "irunkan@gmail.com",
+        "date_of_birth": "1980-07-18",
+        "probation_ends_on": "2026-06-03",
+        "hired_on": "2026-03-03",
+        "gender": {
+            "id": 11467,
+            "name": "female"
+        },
+        "legal_entity": null,
+        "position": {
+            "id": 340014,
+            "name": "\u041f\u043e\u043c\u0456\u0447\u043d\u0438\u043a \u0456\u043d\u0441\u043f\u0435\u043a\u0442\u043e\u0440\u0430 \u0437 \u043a\u0430\u0434\u0440\u0456\u0432"
+        },
+        "job_level": null,
+        "location": {
+            "id": 53759,
+            "name": "\u041b\u044c\u0432\u0456\u0432, \u0412\u0438\u043d\u043d\u0438\u043a\u0438"
+        },
+        "employment_type": {
+            "id": 24661,
+            "name": "\u041d\u0435\u043f\u043e\u0432\u043d\u0430 \u0437\u0430\u0439\u043d\u044f\u0442\u0456\u0441\u0442\u044c (0,5)"
+        },
+        "division": null,
+        "job_profile": null,
+        "department": {
+            "id": 86865,
+            "name": "\u0412\u0456\u0434\u0434\u0456\u043b \"\u0423\u043f\u0440\u0430\u0432\u043b\u0456\u043d\u043d\u044f \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u043e\u043c\"",
+            "parent_id": 110489,
+            "manager_id": 268597,
+            "department_level": null,
+            "created_at": "2024-07-30T14:51:26.090Z",
+            "updated_at": "2025-07-11T10:23:25.940Z"
+        },
+        "reporting_to": {
+            "id": 268597,
+            "first_name": "\u0410\u043d\u043d\u0430",
+            "last_name": "\u0424\u0415\u041d\u041a\u041e",
+            "email": "a.fenko@superhumans.com"
+        },
+        "created_at": "2026-03-02T09:11:00.550Z",
+        "updated_at": "2026-03-03T15:31:57.702Z"
+    },
+    {
         "id": 599565,
         "status": "employed",
         "access": true,
@@ -23821,9 +24237,9 @@
         "first_name": "\u0420\u043e\u043a\u0441\u043e\u043b\u044f\u043d\u0430",
         "middle_name": "\u0412\u043e\u043b\u043e\u0434\u0438\u043c\u0438\u0440\u0456\u0432\u043d\u0430",
         "last_name": "\u0422\u0420\u0423\u0428",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCTnI3YmdNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--71b10b177cbdeb6508aa2f5a8a6f56371ee348da\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
-        "email": "",
-        "personal_email": "lyanatrush@gmail.com",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCSFkwY1FNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--9125eaf52998ccebf47cca526508e4ebf87063e1\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
+        "email": "r.trush@superhumans.com",
+        "personal_email": "",
         "date_of_birth": "1995-12-06",
         "probation_ends_on": "2026-06-02",
         "hired_on": "2026-03-02",
@@ -23863,7 +24279,7 @@
             "email": "s.bui@superhumans.com"
         },
         "created_at": "2026-02-27T14:36:08.202Z",
-        "updated_at": "2026-02-27T14:38:02.328Z"
+        "updated_at": "2026-03-04T15:45:39.221Z"
     },
     {
         "id": 339653,
@@ -24022,58 +24438,6 @@
         "updated_at": "2026-02-13T13:16:59.341Z"
     },
     {
-        "id": 280307,
-        "status": "employed",
-        "access": true,
-        "full_name": "\u0424\u0410\u0420\u041c\u0410\u0413\u0410 \u041c\u0430\u0440\u0442\u0430",
-        "first_name": "\u041c\u0430\u0440\u0442\u0430",
-        "middle_name": "\u041b\u044e\u0431\u043e\u043c\u0438\u0440\u0456\u0432\u043d\u0430",
-        "last_name": "\u0424\u0410\u0420\u041c\u0410\u0413\u0410",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNVFWbmc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--a68d8ca6083d174d0fd198058bf8988d20dbe92d\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--808f65a1ff30a4a6d4fa26aa8bb792611f542fec\/%D0%A4%D0%90%D0%A0%D0%9C%D0%90%D0%93%D0%90%20%D0%9C%D0%B0%D1%80%D1%82%D0%B0%20%D0%9B%D1%8E%D0%B1%D0%BE%D0%BC%D0%B8%D1%80%D1%96%D0%B2%D0%BD%D0%B0.jpg?expires_in=86400",
-        "email": "m.farmaha@superhumans.com",
-        "personal_email": "",
-        "date_of_birth": "1987-10-02",
-        "probation_ends_on": null,
-        "hired_on": "2023-04-10",
-        "gender": {
-            "id": 11467,
-            "name": "female"
-        },
-        "legal_entity": null,
-        "position": {
-            "id": 190691,
-            "name": "\u041b\u0456\u043a\u0430\u0440-\u0434\u0456\u0454\u0442\u043e\u043b\u043e\u0433"
-        },
-        "job_level": null,
-        "location": {
-            "id": 53759,
-            "name": "\u041b\u044c\u0432\u0456\u0432, \u0412\u0438\u043d\u043d\u0438\u043a\u0438"
-        },
-        "employment_type": {
-            "id": 24661,
-            "name": "\u041d\u0435\u043f\u043e\u0432\u043d\u0430 \u0437\u0430\u0439\u043d\u044f\u0442\u0456\u0441\u0442\u044c (0,5)"
-        },
-        "division": null,
-        "job_profile": null,
-        "department": {
-            "id": 74827,
-            "name": "\u0412\u0456\u0434\u0434\u0456\u043b\u0435\u043d\u043d\u044f \"\u0426\u0435\u043d\u0442\u0440 \u0440\u0435\u0430\u0431\u0456\u043b\u0456\u0442\u0430\u0446\u0456\u0457\"",
-            "parent_id": 110489,
-            "manager_id": 280344,
-            "department_level": null,
-            "created_at": "2024-02-27T14:31:16.023Z",
-            "updated_at": "2025-07-11T10:12:16.843Z"
-        },
-        "reporting_to": {
-            "id": 280344,
-            "first_name": "\u0420\u043e\u043c\u0430\u043d",
-            "last_name": "\u041e\u041b\u0406\u0419\u041d\u0418\u041a",
-            "email": "r.oliinyk@superhumans.com"
-        },
-        "created_at": "2024-02-27T14:31:05.390Z",
-        "updated_at": "2026-01-19T13:01:40.251Z"
-    },
-    {
         "id": 500274,
         "status": "employed",
         "access": true,
@@ -24126,6 +24490,58 @@
         "updated_at": "2026-01-18T18:02:14.369Z"
     },
     {
+        "id": 280307,
+        "status": "employed",
+        "access": true,
+        "full_name": "\u0424\u0410\u0420\u041c\u0410\u0413\u0410 \u041c\u0430\u0440\u0442\u0430",
+        "first_name": "\u041c\u0430\u0440\u0442\u0430",
+        "middle_name": "\u041b\u044e\u0431\u043e\u043c\u0438\u0440\u0456\u0432\u043d\u0430",
+        "last_name": "\u0424\u0410\u0420\u041c\u0410\u0413\u0410",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNVFWbmc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--a68d8ca6083d174d0fd198058bf8988d20dbe92d\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--808f65a1ff30a4a6d4fa26aa8bb792611f542fec\/%D0%A4%D0%90%D0%A0%D0%9C%D0%90%D0%93%D0%90%20%D0%9C%D0%B0%D1%80%D1%82%D0%B0%20%D0%9B%D1%8E%D0%B1%D0%BE%D0%BC%D0%B8%D1%80%D1%96%D0%B2%D0%BD%D0%B0.jpg?expires_in=86400",
+        "email": "m.farmaha@superhumans.com",
+        "personal_email": "",
+        "date_of_birth": "1987-10-02",
+        "probation_ends_on": null,
+        "hired_on": "2023-04-10",
+        "gender": {
+            "id": 11467,
+            "name": "female"
+        },
+        "legal_entity": null,
+        "position": {
+            "id": 190691,
+            "name": "\u041b\u0456\u043a\u0430\u0440-\u0434\u0456\u0454\u0442\u043e\u043b\u043e\u0433"
+        },
+        "job_level": null,
+        "location": {
+            "id": 53759,
+            "name": "\u041b\u044c\u0432\u0456\u0432, \u0412\u0438\u043d\u043d\u0438\u043a\u0438"
+        },
+        "employment_type": {
+            "id": 24661,
+            "name": "\u041d\u0435\u043f\u043e\u0432\u043d\u0430 \u0437\u0430\u0439\u043d\u044f\u0442\u0456\u0441\u0442\u044c (0,5)"
+        },
+        "division": null,
+        "job_profile": null,
+        "department": {
+            "id": 74827,
+            "name": "\u0412\u0456\u0434\u0434\u0456\u043b\u0435\u043d\u043d\u044f \"\u0426\u0435\u043d\u0442\u0440 \u0440\u0435\u0430\u0431\u0456\u043b\u0456\u0442\u0430\u0446\u0456\u0457\"",
+            "parent_id": 110489,
+            "manager_id": 280344,
+            "department_level": null,
+            "created_at": "2024-02-27T14:31:16.023Z",
+            "updated_at": "2025-07-11T10:12:16.843Z"
+        },
+        "reporting_to": {
+            "id": 280344,
+            "first_name": "\u0420\u043e\u043c\u0430\u043d",
+            "last_name": "\u041e\u041b\u0406\u0419\u041d\u0418\u041a",
+            "email": "r.oliinyk@superhumans.com"
+        },
+        "created_at": "2024-02-27T14:31:05.390Z",
+        "updated_at": "2026-01-19T13:01:40.251Z"
+    },
+    {
         "id": 390481,
         "status": "employed",
         "access": true,
@@ -24175,7 +24591,7 @@
             "email": "t.korotka@superhumans.com"
         },
         "created_at": "2024-11-14T12:48:34.221Z",
-        "updated_at": "2026-02-26T11:45:04.506Z"
+        "updated_at": "2026-03-05T13:03:42.308Z"
     },
     {
         "id": 268597,
@@ -24227,7 +24643,7 @@
             "email": "a.ovcharenko@superhumans.com"
         },
         "created_at": "2024-01-24T13:50:27.938Z",
-        "updated_at": "2026-02-24T13:31:49.507Z"
+        "updated_at": "2026-03-03T07:42:25.417Z"
     },
     {
         "id": 385030,
@@ -24698,58 +25114,6 @@
         "updated_at": "2025-09-23T20:11:15.754Z"
     },
     {
-        "id": 597846,
-        "status": "probation",
-        "access": true,
-        "full_name": "\u0426\u0410\u041f\u0410\u0420 \u0421\u0442\u0435\u043f\u0430\u043d",
-        "first_name": "\u0421\u0442\u0435\u043f\u0430\u043d",
-        "middle_name": "\u041c\u0438\u0445\u0430\u0439\u043b\u043e\u0432\u0438\u0447",
-        "last_name": "\u0426\u0410\u041f\u0410\u0420",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCUE1pUmdNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--8f02d3348f09cd2f671f14159b0346f819fb97ae\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
-        "email": "s.tsapar@superhumans.com",
-        "personal_email": "tsaparsm@ukr.net",
-        "date_of_birth": "1960-11-08",
-        "probation_ends_on": "2026-03-01",
-        "hired_on": "2025-12-01",
-        "gender": {
-            "id": 11466,
-            "name": "male"
-        },
-        "legal_entity": null,
-        "position": {
-            "id": 319109,
-            "name": "\u0414\u0438\u0440\u0435\u043a\u0442\u043e\u0440 \u0437 \u0431\u0443\u0434\u0456\u0432\u0435\u043b\u044c\u043d\u0438\u0445 \u043f\u0440\u043e\u0454\u043a\u0442\u0456\u0432"
-        },
-        "job_level": null,
-        "location": {
-            "id": 53759,
-            "name": "\u041b\u044c\u0432\u0456\u0432, \u0412\u0438\u043d\u043d\u0438\u043a\u0438"
-        },
-        "employment_type": {
-            "id": 20495,
-            "name": "Full-time"
-        },
-        "division": null,
-        "job_profile": null,
-        "department": {
-            "id": 134459,
-            "name": "\u0412\u0456\u0434\u0434\u0456\u043b \u0435\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u0446\u0456\u0457 \u0442\u0430 \u0433\u043e\u0441\u043f\u043e\u0434\u0430\u0440\u0441\u0442\u0432\u0430",
-            "parent_id": 110489,
-            "manager_id": 604620,
-            "department_level": null,
-            "created_at": "2026-01-07T12:33:34.322Z",
-            "updated_at": "2026-01-07T12:33:34.322Z"
-        },
-        "reporting_to": {
-            "id": 280430,
-            "first_name": "\u042e\u043b\u0456\u044f",
-            "last_name": "\u0421\u0415\u041b\u0415\u0417\u041d\u042c\u041e\u0412\u0410",
-            "email": "j.seleznyova@superhumans.com"
-        },
-        "created_at": "2025-11-28T10:03:42.190Z",
-        "updated_at": "2026-01-27T12:53:56.130Z"
-    },
-    {
         "id": 433760,
         "status": "employed",
         "access": true,
@@ -25062,6 +25426,58 @@
         "updated_at": "2026-01-19T21:00:10.006Z"
     },
     {
+        "id": 660734,
+        "status": "probation",
+        "access": true,
+        "full_name": "\u0427\u0410\u041b\u042c\u0426\u0415\u0412\u0410 \u041a\u0430\u0442\u0435\u0440\u0438\u043d\u0430",
+        "first_name": "\u041a\u0430\u0442\u0435\u0440\u0438\u043d\u0430",
+        "middle_name": "\u0414\u043c\u0438\u0442\u0440\u0456\u0432\u043d\u0430 ",
+        "last_name": "\u0427\u0410\u041b\u042c\u0426\u0415\u0412\u0410",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCQ2dhY0FNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--cfb76f547b5dc5b5389966f015c2a107bbf6d710\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
+        "email": "",
+        "personal_email": "coldbones228@gmail.com",
+        "date_of_birth": "2004-05-26",
+        "probation_ends_on": "2026-06-09",
+        "hired_on": "2026-03-09",
+        "gender": {
+            "id": 11467,
+            "name": "female"
+        },
+        "legal_entity": null,
+        "position": {
+            "id": 190687,
+            "name": "\u0410\u0441\u0438\u0441\u0442\u0435\u043d\u0442 \u0444\u0456\u0437\u0438\u0447\u043d\u043e\u0433\u043e \u0442\u0435\u0440\u0430\u043f\u0435\u0432\u0442\u0430"
+        },
+        "job_level": null,
+        "location": {
+            "id": 58602,
+            "name": "\u041e\u0434\u0435\u0441\u0430"
+        },
+        "employment_type": {
+            "id": 20495,
+            "name": "Full-time"
+        },
+        "division": null,
+        "job_profile": null,
+        "department": {
+            "id": 139378,
+            "name": "\u0412\u0456\u0434\u0434\u0456\u043b\u0435\u043d\u043d\u044f \"\u0426\u0435\u043d\u0442\u0440 \u0440\u0435\u0430\u0431\u0456\u043b\u0456\u0442\u0430\u0446\u0456\u0457\" \u041e\u0434\u0435\u0441\u0430",
+            "parent_id": 137215,
+            "manager_id": 642148,
+            "department_level": null,
+            "created_at": "2026-02-17T06:25:36.120Z",
+            "updated_at": "2026-02-18T12:43:19.410Z"
+        },
+        "reporting_to": {
+            "id": 642148,
+            "first_name": "\u041e\u043b\u0435\u043d\u0430",
+            "last_name": "\u0422\u0410\u0420\u0410\u041a\u0410\u041d\u041e\u0412\u0410",
+            "email": "o.tarakanova@superhumans.com"
+        },
+        "created_at": "2026-03-02T15:43:23.656Z",
+        "updated_at": "2026-03-04T12:17:41.139Z"
+    },
+    {
         "id": 280422,
         "status": "employed",
         "access": true,
@@ -25121,7 +25537,7 @@
         "first_name": "\u042e\u0440\u0456\u0439",
         "middle_name": "\u0412\u043e\u043b\u043e\u0434\u0438\u043c\u0438\u0440\u043e\u0432\u0438\u0447 ",
         "last_name": "\u0427\u0415\u041f\u0423\u0420\u041d\u0418\u0419",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "",
         "personal_email": "",
         "date_of_birth": "1984-07-16",
@@ -25381,7 +25797,7 @@
         "first_name": "\u041e\u043b\u044c\u0433\u0430",
         "middle_name": "\u0410\u043d\u0430\u0442\u043e\u043b\u0456\u0457\u0432\u043d\u0430",
         "last_name": "\u0428\u0410\u041f\u041e\u0412\u0410\u041b",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCQkp3aFFJPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--d01c382897fbdd122fb2ccff26a2a543d9253f86\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCT3pNY1FNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--2bed1e72cdabfb61637fe881f2696e5f386792bb\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
         "email": "o.shapoval@superhumans.com",
         "personal_email": "o.shapoval@superhumans.com",
         "date_of_birth": "1998-07-06",
@@ -25423,7 +25839,7 @@
             "email": "a.fenko@superhumans.com"
         },
         "created_at": "2025-04-02T13:39:58.939Z",
-        "updated_at": "2026-01-20T08:23:16.427Z"
+        "updated_at": "2026-03-05T06:58:24.287Z"
     },
     {
         "id": 500761,
@@ -25485,7 +25901,7 @@
         "first_name": "\u0406\u0432\u0430\u043d\u043d\u0430",
         "middle_name": "\u0412\u043e\u043b\u043e\u0434\u0438\u043c\u0438\u0440\u0456\u0432\u043d\u0430",
         "last_name": "\u0428\u0410\u0428\u0423\u0420\u041a\u0406\u041d\u0410",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCS0J6Y0FNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e65c950dbbe9128a165466d1150d38d9d245a4ee\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
         "email": "",
         "personal_email": "",
         "date_of_birth": "1987-03-06",
@@ -25527,7 +25943,7 @@
             "email": "i.tyshyk@superhumans.com"
         },
         "created_at": "2026-02-27T14:14:19.589Z",
-        "updated_at": "2026-02-27T14:14:45.221Z"
+        "updated_at": "2026-03-03T10:25:52.928Z"
     },
     {
         "id": 351157,
@@ -25631,7 +26047,7 @@
             "email": "international@superhumans.com"
         },
         "created_at": "2024-12-19T15:48:46.892Z",
-        "updated_at": "2026-02-20T15:31:28.586Z"
+        "updated_at": "2026-03-04T08:46:00.139Z"
     },
     {
         "id": 280387,
@@ -25742,7 +26158,7 @@
         "first_name": "\u041a\u0430\u0442\u0435\u0440\u0438\u043d\u0430",
         "middle_name": "\u041e\u043b\u0435\u0433\u0456\u0432\u043d\u0430",
         "last_name": "\u0428\u0415\u0412\u0426\u041e\u0412\u0410",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCSkt0ZGdJPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--8a8fd81517be35bb2cfcaa8266039c607cf2aa5c\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCQmREY1FNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--1d86182e0d4998bd657d4d23fad3552fedd6d5e0\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
         "email": "k.shevtsova@superhumans.com",
         "personal_email": "",
         "date_of_birth": "1990-09-03",
@@ -25784,7 +26200,7 @@
             "email": "a.dziubenko@superhumans.com"
         },
         "created_at": "2025-07-09T08:04:51.617Z",
-        "updated_at": "2026-02-25T14:32:39.441Z"
+        "updated_at": "2026-03-04T12:18:07.899Z"
     },
     {
         "id": 536556,
@@ -25794,7 +26210,7 @@
         "first_name": "\u041e\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440",
         "middle_name": "\u0410\u043d\u0434\u0440\u0456\u0439\u043e\u0432\u0438\u0447",
         "last_name": "\u0428\u0415\u0412\u0427\u0415\u041d\u041a\u041e",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "ol.shevchenko@superhumans.com",
         "personal_email": "",
         "date_of_birth": null,
@@ -25888,7 +26304,7 @@
             "email": "i.tyshyk@superhumans.com"
         },
         "created_at": "2025-01-06T10:25:02.393Z",
-        "updated_at": "2026-02-06T10:58:17.993Z"
+        "updated_at": "2026-03-04T12:14:43.326Z"
     },
     {
         "id": 345104,
@@ -26096,7 +26512,7 @@
             "email": "d.turkevich@superhumans.com"
         },
         "created_at": "2025-09-16T13:44:58.414Z",
-        "updated_at": "2025-12-17T11:35:08.079Z"
+        "updated_at": "2026-03-04T14:37:36.380Z"
     },
     {
         "id": 475506,
@@ -26151,6 +26567,58 @@
         "updated_at": "2026-01-14T08:30:37.758Z"
     },
     {
+        "id": 636771,
+        "status": "probation",
+        "access": true,
+        "full_name": "\u0428\u041c\u0410\u0422\u041e\u041a \u0410\u043d\u0434\u0440\u0456\u0439",
+        "first_name": "\u0410\u043d\u0434\u0440\u0456\u0439",
+        "middle_name": "\u0413\u0435\u043d\u043d\u0430\u0434\u0456\u0439\u043e\u0432\u0438\u0447",
+        "last_name": "\u0428\u041c\u0410\u0422\u041e\u041a",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRUZDY1FNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--5939f04711ee891cfd83e0cddccf4c3b33d43e7c\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
+        "email": "",
+        "personal_email": "",
+        "date_of_birth": "1993-08-23",
+        "probation_ends_on": "2026-05-06",
+        "hired_on": "2026-02-06",
+        "gender": {
+            "id": 11466,
+            "name": "male"
+        },
+        "legal_entity": null,
+        "position": {
+            "id": 190673,
+            "name": "\u041b\u0456\u043a\u0430\u0440-\u0430\u043d\u0435\u0441\u0442\u0435\u0437\u0456\u043e\u043b\u043e\u0433"
+        },
+        "job_level": null,
+        "location": {
+            "id": 58604,
+            "name": "\u0414\u043d\u0456\u043f\u0440\u043e"
+        },
+        "employment_type": {
+            "id": 24661,
+            "name": "\u041d\u0435\u043f\u043e\u0432\u043d\u0430 \u0437\u0430\u0439\u043d\u044f\u0442\u0456\u0441\u0442\u044c (0,5)"
+        },
+        "division": null,
+        "job_profile": null,
+        "department": {
+            "id": 114854,
+            "name": "\u0412\u0456\u0434\u0434\u0456\u043b \"\u041c\u0435\u0434\u0438\u0447\u043d\u043e\u0457 \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457\"",
+            "parent_id": 110489,
+            "manager_id": 493873,
+            "department_level": null,
+            "created_at": "2025-06-11T10:05:05.318Z",
+            "updated_at": "2025-08-13T06:42:34.210Z"
+        },
+        "reporting_to": {
+            "id": 493873,
+            "first_name": "\u041a\u0430\u0442\u0435\u0440\u0438\u043d\u0430",
+            "last_name": "\u0411\u0410\u0420\u0421\u0423\u041a\u041e\u0412\u0410",
+            "email": "k.barsukova@superhumans.com"
+        },
+        "created_at": "2026-02-06T11:04:48.584Z",
+        "updated_at": "2026-03-04T12:15:49.656Z"
+    },
+    {
         "id": 636302,
         "status": "probation",
         "access": true,
@@ -26158,7 +26626,7 @@
         "first_name": "\u0410\u043d\u0434\u0440\u0456\u0439",
         "middle_name": "\u0413\u0435\u043d\u043d\u0430\u0434\u0456\u0439\u043e\u0432\u0438\u0447",
         "last_name": "\u0428\u041c\u0410\u0422\u041e\u041a",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-f772d4938c8adfc809cbfeaf0b221c15ef2a761282feac70d226ce5a0e4a1854.png",
         "email": "a.shmatok@superhumans.com",
         "personal_email": "",
         "date_of_birth": "1993-08-23",
@@ -26201,58 +26669,6 @@
         },
         "created_at": "2026-02-06T08:22:58.757Z",
         "updated_at": "2026-02-13T07:40:18.724Z"
-    },
-    {
-        "id": 636771,
-        "status": "probation",
-        "access": true,
-        "full_name": "\u0428\u041c\u0410\u0422\u041e\u041a \u0410\u043d\u0434\u0440\u0456\u0439",
-        "first_name": "\u0410\u043d\u0434\u0440\u0456\u0439",
-        "middle_name": "\u0413\u0435\u043d\u043d\u0430\u0434\u0456\u0439\u043e\u0432\u0438\u0447",
-        "last_name": "\u0428\u041c\u0410\u0422\u041e\u041a",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
-        "email": "",
-        "personal_email": "",
-        "date_of_birth": "1993-08-23",
-        "probation_ends_on": "2026-05-06",
-        "hired_on": "2026-02-06",
-        "gender": {
-            "id": 11466,
-            "name": "male"
-        },
-        "legal_entity": null,
-        "position": {
-            "id": 190673,
-            "name": "\u041b\u0456\u043a\u0430\u0440-\u0430\u043d\u0435\u0441\u0442\u0435\u0437\u0456\u043e\u043b\u043e\u0433"
-        },
-        "job_level": null,
-        "location": {
-            "id": 58604,
-            "name": "\u0414\u043d\u0456\u043f\u0440\u043e"
-        },
-        "employment_type": {
-            "id": 24661,
-            "name": "\u041d\u0435\u043f\u043e\u0432\u043d\u0430 \u0437\u0430\u0439\u043d\u044f\u0442\u0456\u0441\u0442\u044c (0,5)"
-        },
-        "division": null,
-        "job_profile": null,
-        "department": {
-            "id": 114854,
-            "name": "\u0412\u0456\u0434\u0434\u0456\u043b \"\u041c\u0435\u0434\u0438\u0447\u043d\u043e\u0457 \u0435\u0432\u0430\u043a\u0443\u0430\u0446\u0456\u0457\"",
-            "parent_id": 110489,
-            "manager_id": 493873,
-            "department_level": null,
-            "created_at": "2025-06-11T10:05:05.318Z",
-            "updated_at": "2025-08-13T06:42:34.210Z"
-        },
-        "reporting_to": {
-            "id": 493873,
-            "first_name": "\u041a\u0430\u0442\u0435\u0440\u0438\u043d\u0430",
-            "last_name": "\u0411\u0410\u0420\u0421\u0423\u041a\u041e\u0412\u0410",
-            "email": "k.barsukova@superhumans.com"
-        },
-        "created_at": "2026-02-06T11:04:48.584Z",
-        "updated_at": "2026-02-06T11:04:48.772Z"
     },
     {
         "id": 503595,
@@ -26925,7 +27341,7 @@
             "email": "d.turkevich@superhumans.com"
         },
         "created_at": "2024-02-27T14:31:05.358Z",
-        "updated_at": "2026-02-03T07:12:59.726Z"
+        "updated_at": "2026-03-03T09:09:18.670Z"
     },
     {
         "id": 344886,
@@ -26999,8 +27415,8 @@
         },
         "legal_entity": null,
         "position": {
-            "id": 292308,
-            "name": "\u0421\u0442\u0430\u0440\u0448\u0438\u0439 \u0444\u0456\u0437\u0438\u0447\u043d\u0438\u0439 \u0442\u0435\u0440\u0430\u043f\u0435\u0432\u0442"
+            "id": 190688,
+            "name": "\u0424\u0456\u0437\u0438\u0447\u043d\u0438\u0439 \u0442\u0435\u0440\u0430\u043f\u0435\u0432\u0442"
         },
         "job_level": null,
         "location": {
@@ -27029,7 +27445,7 @@
             "email": "i.arkhypova@superhumans.com"
         },
         "created_at": "2025-05-01T19:35:58.478Z",
-        "updated_at": "2026-02-23T06:47:50.903Z"
+        "updated_at": "2026-03-02T15:17:10.530Z"
     },
     {
         "id": 345244,
@@ -27137,7 +27553,7 @@
     },
     {
         "id": 593799,
-        "status": "probation",
+        "status": "employed",
         "access": true,
         "full_name": "\u042f\u041d\u041e\u0412\u0421\u042c\u041a\u0410 \u0414\u0430\u0440'\u044f",
         "first_name": "\u0414\u0430\u0440'\u044f",
@@ -27237,7 +27653,7 @@
             "email": "i.pshyk@superhumans.com"
         },
         "created_at": "2025-08-18T12:32:16.654Z",
-        "updated_at": "2026-02-23T12:15:01.112Z"
+        "updated_at": "2026-03-05T08:18:29.408Z"
     },
     {
         "id": 575147,
@@ -27351,7 +27767,7 @@
         "first_name": "\u041e\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440",
         "middle_name": "\u041f\u0435\u0442\u0440\u043e\u0432\u0438\u0447",
         "last_name": "\u042f\u0420\u0415\u041c\u0427\u0423\u041a",
-        "avatar_url": "https:\/\/cdn.peopleforce.io\/assets\/default_employee_thumbnail_200-60ca794299cc989603739d02904bee498bd573cece97404156565905bd47ce65.png",
+        "avatar_url": "https:\/\/cdn.peopleforce.io\/rails\/active_storage\/representations\/proxy\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRzhhY0FNPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f31b6ce5ed6c0157f0ef3d0f9594e0d12294e3ed\/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2QzNKbGMybDZaVWtpRFRJd01IZ3lNREJlQmpzR1ZEb01aM0poZG1sMGVVa2lDMk5sYm5SbGNnWTdCbFE2Q1dOeWIzQkpJaEF5TURCNE1qQXdLekFyTUFZN0JsUT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--20d5ec93e17cd474e319b7faf53969d8a4124a6e\/image.png?expires_in=86400",
         "email": "",
         "personal_email": "aleksint62@gmail.com",
         "date_of_birth": "1962-02-09",
@@ -27393,7 +27809,7 @@
             "email": "k.boldyrev@superhumans.com"
         },
         "created_at": "2026-02-26T15:30:06.393Z",
-        "updated_at": "2026-02-26T16:19:10.917Z"
+        "updated_at": "2026-03-02T15:45:54.696Z"
     },
     {
         "id": 483361,
