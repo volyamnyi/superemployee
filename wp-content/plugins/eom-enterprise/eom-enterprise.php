@@ -17,6 +17,7 @@ if (file_exists(EOM_PATH . 'vendor/autoload.php')) {
     require_once EOM_PATH . 'vendor/autoload.php';
 }
 
+require_once EOM_PATH . 'includes/Core/Activator.php';
 require_once EOM_PATH . 'includes/Core/Plugin.php';
 require_once EOM_PATH . 'includes/Services/Google_Auth_Service.php';
 
@@ -30,6 +31,7 @@ register_deactivation_hook(__FILE__, ['EOM\Core\Activator', 'deactivate']);
 add_action('plugins_loaded', function () {
     (new \EOM\Core\Plugin())->init();
 });
+
 
 // ================== Google OAuth redirect ==================
 add_action('admin_post_nopriv_eom_google_auth', [\EOM\Services\Google_Auth_Service::class, 'handle_redirect']);
