@@ -5,6 +5,9 @@ namespace EOM\API;
 use WP_REST_Controller;
 use WP_REST_Response;
 
+use PhpOffice\PhpSpreadsheet\Spreadsheet;
+use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
+
 class Rest_Controller extends WP_REST_Controller
 {
     public function register()
@@ -37,7 +40,7 @@ class Rest_Controller extends WP_REST_Controller
             'methods' => 'GET',
             'callback' => [$this, 'export_month'],
             'permission_callback' => function () {
-                return current_user_can('manage_options');  
+                return current_user_can('manage_options');
             },
         ]);
 
@@ -45,7 +48,7 @@ class Rest_Controller extends WP_REST_Controller
             'methods' => 'GET',
             'callback' => [$this, 'export_year'],
             'permission_callback' => function () {
-                return current_user_can('manage_options'); 
+                return current_user_can('manage_options');
             },
         ]);
     }
@@ -117,7 +120,7 @@ class Rest_Controller extends WP_REST_Controller
 
         $current_user = $_SESSION['eom_google_user'];
         $voter_email = sanitize_email($current_user['email']);
-        $voter_name = !empty($data['anonymous']) ? 'Анонім|' . sanitize_text_field($current_user['name']) : sanitize_text_field($current_user['name']);
+        $voter_name = !empty($data['anonymous']) ? 'Анонім' : sanitize_text_field($current_user['name']);
         $month_key = date('Y-m');
 
         $inserted_count = 0;
@@ -161,11 +164,11 @@ class Rest_Controller extends WP_REST_Controller
             $inserted_count++;
 
             // Email
-            /*wp_mail(
+            wp_mail(
                 $emp_email,
                 'Вам подяка від колеги 🎉',
-                str_starts_with('Анонім|') ? "Ви отримали голос!\n\nПодяка: $gratitude\nКатегорія: $value_type\nВід: Анонім" : "Ви отримали голос!\n\nПодяка: $gratitude\nКатегорія: $value_type\nВід: $voter_name"
-            );*/
+                "Ви отримали подяку!\n\nПодяка: $gratitude\nКатегорія: $value_type\nВід: $voter_name"
+            );
         }
 
         if ($inserted_count === 0) {
@@ -194,7 +197,7 @@ class Rest_Controller extends WP_REST_Controller
 
         $employees = json_decode(file_get_contents($employees_file), true);
 
-        $allowed_locations = [53759, 58604, 58602];
+        $allowed_locations = [53759, 58604, 58602, 51910, 50369];
 
         if ($location && $location !== 'all') {
             $allowed_locations = [(int) $location];
@@ -251,60 +254,145 @@ class Rest_Controller extends WP_REST_Controller
         return rest_ensure_response($results);
     }
 
-    public function export_month($request) {
+public function export_month($request)
+{
     global $wpdb;
     $table = $wpdb->prefix . 'eom_votes';
+
     $month = sanitize_text_field($request->get_param('month') ?? date('Y-m'));
+    $location = $request->get_param('location') ?? 'all';
 
-    $results = $wpdb->get_results(
-        $wpdb->prepare(
-            "SELECT employee_email, COUNT(*) as votes
-             FROM $table
-             WHERE month_key = %s
-             GROUP BY employee_email
-             ORDER BY votes DESC",
-            $month
-        ),
-        ARRAY_A
-    );
+    $employees_file = WP_CONTENT_DIR . '/uploads/eom_cache/employees.json';
+    if (!file_exists($employees_file)) return rest_ensure_response(['error' => 'Employees cache missing']);
 
-    // Формуємо CSV
-    $csv = "Employee Email,Votes\n";
-    foreach ($results as $row) {
-        $csv .= "{$row['employee_email']},{$row['votes']}\n";
+    $employees = json_decode(file_get_contents($employees_file), true);
+
+    $allowed_locations = [53759, 58604, 58602, 51910, 50369];
+    if ($location !== 'all') {
+        $allowed_locations = [(int) $location];
     }
 
-    return rest_ensure_response([
-        'content' => $csv,
-        'filename' => "votes_{$month}.csv"
-    ]);
+    $employee_map = [];
+    $employee_emails = [];
+    foreach ($employees as $emp) {
+        if (!isset($emp['location']['id'])) continue;
+        if (!in_array((int)$emp['location']['id'], $allowed_locations)) continue;
+
+        $email = sanitize_email($emp['email']);
+        if (!$email) continue;
+
+        $employee_emails[] = $email;
+        $employee_map[$email] = $emp['full_name'];
+    }
+
+    if (!$employee_emails) return rest_ensure_response(['error' => 'No employees found']);
+
+    $placeholders = implode(',', array_fill(0, count($employee_emails), '%s'));
+    $query = "
+        SELECT employee_email, COUNT(*) as votes
+        FROM $table
+        WHERE month_key = %s
+        AND employee_email IN ($placeholders)
+        GROUP BY employee_email
+        ORDER BY votes DESC
+    ";
+    $params = array_merge([$month], $employee_emails);
+    $results = $wpdb->get_results($wpdb->prepare($query, ...$params), ARRAY_A);
+
+    $spreadsheet = new Spreadsheet();
+    $sheet = $spreadsheet->getActiveSheet();
+    $sheet->setCellValue('A1', 'Employee Name');
+    $sheet->setCellValue('B1', 'Employee Email');
+    $sheet->setCellValue('C1', 'Votes');
+
+    $row = 2;
+    foreach ($results as $res) {
+        $email = $res['employee_email'];
+        $name = $employee_map[$email] ?? '';
+        $sheet->setCellValue("A{$row}", $name);
+        $sheet->setCellValue("B{$row}", $email);
+        $sheet->setCellValue("C{$row}", $res['votes']);
+        $row++;
+    }
+
+    $filename = "votes_{$month}.xlsx";
+    header('Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
+    header("Content-Disposition: attachment; filename=\"{$filename}\"");
+    header('Cache-Control: max-age=0');
+
+    $writer = new Xlsx($spreadsheet);
+    $writer->save('php://output');
+    exit;
 }
 
-public function export_year($request) {
+public function export_year($request)
+{
     global $wpdb;
     $table = $wpdb->prefix . 'eom_votes';
+
     $year = sanitize_text_field($request->get_param('year') ?? date('Y'));
+    $location = $request->get_param('location') ?? 'all';
 
-    $results = $wpdb->get_results(
-        $wpdb->prepare(
-            "SELECT employee_email, COUNT(*) as votes
-             FROM $table
-             WHERE month_key LIKE %s
-             GROUP BY employee_email
-             ORDER BY votes DESC",
-            $year . '%'
-        ),
-        ARRAY_A
-    );
+    $employees_file = WP_CONTENT_DIR . '/uploads/eom_cache/employees.json';
+    if (!file_exists($employees_file)) return rest_ensure_response(['error' => 'Employees cache missing']);
 
-    $csv = "Employee Email,Votes\n";
-    foreach ($results as $row) {
-        $csv .= "{$row['employee_email']},{$row['votes']}\n";
+    $employees = json_decode(file_get_contents($employees_file), true);
+
+    $allowed_locations = [53759, 58604, 58602, 51910, 50369];
+    if ($location !== 'all') {
+        $allowed_locations = [(int) $location];
     }
 
-    return rest_ensure_response([
-        'content' => $csv,
-        'filename' => "votes_{$year}.csv"
-    ]);
+    $employee_map = [];
+    $employee_emails = [];
+    foreach ($employees as $emp) {
+        if (!isset($emp['location']['id'])) continue;
+        if (!in_array((int)$emp['location']['id'], $allowed_locations)) continue;
+
+        $email = sanitize_email($emp['email']);
+        if (!$email) continue;
+
+        $employee_emails[] = $email;
+        $employee_map[$email] = $emp['full_name'];
+    }
+
+    if (!$employee_emails) return rest_ensure_response(['error' => 'No employees found']);
+
+    $placeholders = implode(',', array_fill(0, count($employee_emails), '%s'));
+    $query = "
+        SELECT employee_email, COUNT(*) as votes
+        FROM $table
+        WHERE month_key LIKE %s
+        AND employee_email IN ($placeholders)
+        GROUP BY employee_email
+        ORDER BY votes DESC
+    ";
+    $params = array_merge([$year . '%'], $employee_emails);
+    $results = $wpdb->get_results($wpdb->prepare($query, ...$params), ARRAY_A);
+
+    $spreadsheet = new Spreadsheet();
+    $sheet = $spreadsheet->getActiveSheet();
+    $sheet->setCellValue('A1', 'Employee Name');
+    $sheet->setCellValue('B1', 'Employee Email');
+    $sheet->setCellValue('C1', 'Votes');
+
+    $row = 2;
+    foreach ($results as $res) {
+        $email = $res['employee_email'];
+        $name = $employee_map[$email] ?? '';
+        $sheet->setCellValue("A{$row}", $name);
+        $sheet->setCellValue("B{$row}", $email);
+        $sheet->setCellValue("C{$row}", $res['votes']);
+        $row++;
+    }
+
+    $filename = "votes_{$year}.xlsx";
+    header('Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
+    header("Content-Disposition: attachment; filename=\"{$filename}\"");
+    header('Cache-Control: max-age=0');
+
+    $writer = new Xlsx($spreadsheet);
+    $writer->save('php://output');
+    exit;
 }
 }

@@ -24,6 +24,10 @@ if (file_exists(EOM_PATH . 'includes/Core/Activator.php')) {
     require_once EOM_PATH . 'includes/Core/Activator.php';
 }
 
+
+add_action('admin_post_eom_google_auth', ['EOM\Services\Google_Auth_Service', 'handle_redirect']);
+add_action('admin_post_nopriv_eom_google_auth', ['EOM\Services\Google_Auth_Service', 'handle_redirect']);
+
 register_activation_hook(__FILE__, ['EOM\Core\Activator', 'activate']);
 register_deactivation_hook(__FILE__, ['EOM\Core\Activator', 'deactivate']);
 

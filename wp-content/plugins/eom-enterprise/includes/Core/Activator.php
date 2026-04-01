@@ -24,7 +24,7 @@ class Activator
             created_at DATETIME,
             PRIMARY KEY (id),
             gratitude_text TEXT,
-            value_type VARCHAR(20),
+            value_type VARCHAR(100),
             KEY voter_email (voter_email),
             KEY employee_email (employee_email),
             KEY month_key (month_key),
@@ -45,7 +45,6 @@ class Activator
         ) $charset;
         ");
 
-        // Таблиця fraud log
         dbDelta("
         CREATE TABLE {$wpdb->prefix}eom_fraud_log (
             id BIGINT UNSIGNED AUTO_INCREMENT,

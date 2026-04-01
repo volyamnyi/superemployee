@@ -69,7 +69,9 @@ class Peopleforce_Service
             foreach ($data['data'] as $emp) {
                 $status = $emp['status'] ?? '';
                 $access = $emp['access'] ?? false;
-                if (in_array($status, ['employed','probation'], true) && $access) {
+                $email = $emp['email'] ?? '';
+                
+                if (in_array($status, ['employed','probation'], true) && $access && $email) {
                     $allEmployees[] = $emp;
                 }
             }

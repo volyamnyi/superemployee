@@ -50,7 +50,7 @@ class Admin_Page
                 <tr valign="top">
                     <th scope="row">Google Client ID</th>
                     <td>
-                        <input type="text" name="eom_google_client_id"
+                        <input type="password" name="eom_google_client_id"
                                value="<?php echo esc_attr(get_option('eom_google_client_id')); ?>"
                                style="width: 400px;">
                     </td>
@@ -58,7 +58,7 @@ class Admin_Page
                 <tr valign="top">
                     <th scope="row">Google Client Secret</th>
                     <td>
-                        <input type="text" name="eom_google_client_secret"
+                        <input type="password" name="eom_google_client_secret"
                                value="<?php echo esc_attr(get_option('eom_google_client_secret')); ?>"
                                style="width: 400px;">
                     </td>
@@ -66,7 +66,7 @@ class Admin_Page
                 <tr valign="top">
                     <th scope="row">PeopleForce API Token</th>
                     <td>
-                        <input type="text" name="eom_pf_token"
+                        <input type="password" name="eom_pf_token"
                                value="<?php echo esc_attr(get_option('eom_pf_token')); ?>"
                                style="width: 400px;">
                     </td>
@@ -115,6 +115,7 @@ class Admin_Page
     <strong>Локація:</strong>
         <button class="eom-location-filter" data-location="all">Всі</button>
         <button class="eom-location-filter" data-location="53759">Львів</button>
+        <button class="eom-location-filter" data-location="51910">Київ</button>
         <button class="eom-location-filter" data-location="58604">Дніпро</button>
         <button class="eom-location-filter" data-location="58602">Одеса</button>
         <button class="eom-location-filter" data-location="50369">Віддалена робота</button>
@@ -143,7 +144,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     let currentLocation = 'all';
     const monthInput = document.getElementById('eom-month-select');
 
-    const eomRestNonce = '<?php echo wp_create_nonce("wp_rest"); ?>';
+    const eomRestNonce = '<?php echo wp_create_nonce('wp_rest'); ?>';
 
     function adjustMonth(dateStr, delta) {
         const [year, month] = dateStr.split('-').map(Number);
@@ -258,10 +259,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         link.click();
     }
 
-    // Ініціалізація графіку
     loadChart(monthInput.value);
 
-    // Місяці
     document.getElementById('prev-month').addEventListener('click', () => {
         monthInput.value = adjustMonth(monthInput.value, -1);
         loadChart(monthInput.value);
@@ -272,7 +271,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
     monthInput.addEventListener('change', () => loadChart(monthInput.value));
 
-    // Фільтр локації
     document.querySelectorAll('.eom-location-filter').forEach(btn => {
         btn.addEventListener('click', () => {
             currentLocation = btn.dataset.location;
@@ -282,16 +280,17 @@ document.addEventListener('DOMContentLoaded', async () => {
         });
     });
 
-    // Експорт
     document.getElementById('export-month').addEventListener('click', () => {
-        downloadCSV("<?php echo esc_url(rest_url('eom/v1/export-month')); ?>?month=" + monthInput.value);
-    });
-    document.getElementById('export-year').addEventListener('click', () => {
-        const year = monthInput.value.substring(0,4);
-        downloadCSV("<?php echo esc_url(rest_url('eom/v1/export-year')); ?>?year=" + year);
-    });
+    const url = "<?php echo esc_url(rest_url('eom/v1/export-month')); ?>?month=" + monthInput.value + "&location=" + currentLocation;
+    downloadCSV(url);
+});
 
-    // Автооновлення лише поточного місяця
+document.getElementById('export-year').addEventListener('click', () => {
+    const year = monthInput.value.substring(0,4);
+    const url = "<?php echo esc_url(rest_url('eom/v1/export-year')); ?>?year=" + year + "&location=" + currentLocation;
+    downloadCSV(url);
+});
+
     setInterval(() => {
         const today = new Date();
         const currentMonth = `${today.getFullYear()}-${(today.getMonth()+1).toString().padStart(2,'0')}`;

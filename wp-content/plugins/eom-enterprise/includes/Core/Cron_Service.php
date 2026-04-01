@@ -1,7 +1,7 @@
 <?php
 namespace EOM\Core;
 
-class Cron_Service
+/*class Cron_Service
 {
     public function init()
     {
@@ -38,4 +38,4 @@ class Cron_Service
             $place++;
         }
     }
-}
+}*/

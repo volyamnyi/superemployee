@@ -7,14 +7,12 @@ class Fraud_Service
     {
         global $wpdb;
 
-        // Перевірка повторного голосування
         $exists = $wpdb->get_var($wpdb->prepare(
             "SELECT COUNT(*) FROM {$wpdb->prefix}eom_votes WHERE voter_email = %s AND month_key = %s",
             $email, $month
         ));
         if ($exists > 0) throw new \Exception('Ви вже голосували цього місяця');
 
-        // Ліміт голосів з одного IP
         $ipCount = $wpdb->get_var($wpdb->prepare(
             "SELECT COUNT(*) FROM {$wpdb->prefix}eom_votes WHERE ip_address = %s AND month_key = %s",
             $ip, $month
